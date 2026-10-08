@@ -9,6 +9,18 @@ const nextConfig = {
     ],
   },
 
+  // Always serve the site on www (matches the canonical URLs in lib/seo.js).
+  async redirects() {
+    return [
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "sobhaaurelia.com" }],
+        destination: "https://www.sobhaaurelia.com/:path*",
+        permanent: true,
+      },
+    ];
+  },
+
   async rewrites() {
     return [
       {
