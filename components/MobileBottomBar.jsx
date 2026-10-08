@@ -30,7 +30,7 @@ export default function MobileBottomBar() {
           aria-label="Chat on WhatsApp"
         >
           <FaWhatsapp className="text-white text-xl" />
-          <span className="text-white text-xs font-medium">+918317452005</span>
+          <span className="text-white text-xs font-medium">WhatsApp</span>
         </Link>
 
       </div>
