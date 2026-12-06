@@ -116,7 +116,7 @@ export default function ProjectHighlights() {
   </h2>
 
   <p>
-    <IntLink href="/"><strong>Sobha Aurelia</strong></IntLink> by <ExtLink href="https://www.sobha.com/"><strong>Sobha Limited</strong></ExtLink> is a proposed premium residential development in <b>Mullur</b>, <IntLink href="https://www.sobhaaurelia.com/sarjapur"><strong>Sarjapur Road</strong></IntLink>, <ExtLink href="https://en.wikipedia.org/wiki/Bangalore"><strong>Bangalore</strong></ExtLink>, planned across approximately 25 acres. The project is expected to offer 2, 3, and 4 BHK apartments, with an estimated development of <strong>around 1,400 residential units</strong> and prices starting from <IntLink href="/price"><strong>₹1.2 Cr*</strong></IntLink>. Its scale and proposed configuration are intended to create a spacious residential community for homebuyers looking for modern living in one of Southeast Bangalore's established growth corridors.
+    <IntLink href="/"><strong>Sobha Aurelia</strong></IntLink> by <ExtLink href="https://www.sobha.com/"><strong>Sobha Limited</strong></ExtLink> is a proposed premium residential development in <b>Mullur</b>, <IntLink href="/sarjapur"><strong>Sarjapur Road</strong></IntLink>, <ExtLink href="https://en.wikipedia.org/wiki/Bangalore"><strong>Bangalore</strong></ExtLink>, planned across approximately 25 acres. The project is expected to offer 2, 3, and 4 BHK apartments, with an estimated development of <strong>around 1,400 residential units</strong> and prices starting from <IntLink href="/price"><strong>₹1.2 Cr*</strong></IntLink>. Its scale and proposed configuration are intended to create a spacious residential community for homebuyers looking for modern living in one of Southeast Bangalore's established growth corridors.
   </p>
 
   <p>
