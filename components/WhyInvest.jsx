@@ -1,8 +1,6 @@
 /* eslint-disable react/no-unescaped-entities */
 import { IntLink, ExtLink } from "./SeoLinks";
 
-const WIKI = "https://en.wikipedia.org/wiki/";
-
 export default function WhyInvest() {
   return (
     <section
@@ -26,9 +24,9 @@ export default function WhyInvest() {
               loading="lazy"
             />
         <div className="space-y-6 text-gray-800">
-  <p><IntLink href="/"><strong>Sobha Aurelia</strong></IntLink> is proposed as a premium residential development in <ExtLink href={`${WIKI}Sarjapur`}><strong>Sarjapur</strong></ExtLink>, <ExtLink href={`${WIKI}Bangalore`}><strong>Bangalore</strong></ExtLink>, with <IntLink href="/master-plan"><strong>approximately 25 acres</strong></IntLink> of planned development and <IntLink href="/floor-plan"><strong>2, 3, and 4 BHK apartments</strong></IntLink>. Its proposed location places it within a residential and employment corridor that connects several important parts of Southeast and East Bangalore.</p>
+  <p><strong>Sobha Aurelia</strong> is proposed as a premium residential development in <strong>Sarjapur, Bangalore</strong>, with approximately 25 acres of planned development and 2, 3, and 4 BHK apartments. Its proposed location places it within a residential and employment corridor that connects several important parts of Southeast and East Bangalore.</p>
 
-  <p>The potential investment considerations include the project's location, proposed scale, apartment configuration, developer profile, surrounding infrastructure, and access to employment hubs. However, buyers should evaluate these factors alongside the final <IntLink href="/price">price</IntLink>, approvals, <ExtLink href="https://rera.karnataka.gov.in/">RERA status</ExtLink>, construction progress, and prevailing market conditions before making an investment decision.</p>
+  <p>The potential <IntLink href="/investment">investment considerations</IntLink> include the project's location, proposed scale, apartment configuration, developer profile, surrounding infrastructure, and access to employment hubs. However, buyers should evaluate these factors alongside the final price, approvals, <ExtLink href="https://rera.karnataka.gov.in/">RERA status</ExtLink>, construction progress, and prevailing market conditions before making an investment decision.</p>
 
   <h3 className="text-xl font-bold">1. Strategic Sarjapur Location</h3>
 
@@ -38,9 +36,9 @@ export default function WhyInvest() {
 
   <ul className="list-disc space-y-2 pl-6">
     <li>Access to Sarjapur Road and surrounding arterial routes</li>
-    <li>Connectivity toward the <ExtLink href={`${WIKI}Outer_Ring_Road,_Bangalore`}>Outer Ring Road</ExtLink></li>
-    <li>Road access to <ExtLink href={`${WIKI}Whitefield,_Bangalore`}>Whitefield</ExtLink> and East Bangalore</li>
-    <li>Connection toward <ExtLink href={`${WIKI}Electronic_City`}>Electronic City</ExtLink></li>
+    <li>Connectivity toward the Outer Ring Road</li>
+    <li>Road access to Whitefield and East Bangalore</li>
+    <li>Connection toward Electronic City</li>
     <li>Schools and hospitals across the surrounding area</li>
     <li>Established residential communities</li>
     <li>Growing retail and commercial infrastructure</li>
@@ -50,15 +48,15 @@ export default function WhyInvest() {
 
   <h3 className="text-xl font-bold">2. Access to IT and Employment Hubs</h3>
 
-  <p>The wider Sarjapur area is surrounded by several technology and business destinations. <strong>RGA Tech Park</strong>, <ExtLink href={`${WIKI}Wipro`}><strong>Wipro's</strong></ExtLink> Sarjapur campus, the <strong>Outer Ring Road technology corridor</strong>, <strong>Whitefield</strong>, and <strong>Electronic City</strong> form part of the area's broader employment catchment.</p>
+  <p>The wider Sarjapur area is surrounded by several technology and business destinations. <strong>RGA Tech Park</strong>, <strong>Wipro's</strong> Sarjapur campus, the <strong>Outer Ring Road technology corridor</strong>, <strong>Whitefield</strong>, and <strong>Electronic City</strong> form part of the area's broader employment catchment.</p>
 
   <p>This connectivity provides access to different potential tenant and end-user groups. Professionals working across Southeast and East Bangalore may consider Sarjapur depending on their individual workplace and commuting requirements.</p>
 
-  <p>For investors, exposure to multiple employment zones can be an important consideration when evaluating potential rental demand.</p>
+  <p>For investors, exposure to multiple employment zones can be an important consideration when evaluating potential <IntLink href="/rent">rental demand</IntLink>.</p>
 
   <h3 className="text-xl font-bold">3. 2, 3 and 4 BHK Apartment Options</h3>
 
-  <p>Sobha Aurelia is planned with <IntLink href="/floor-plan"><strong>2, 3, and 4 BHK apartments</strong></IntLink>, with 2 BHK prices expected from <IntLink href="/price"><strong>₹1.2 Cr*</strong></IntLink>. This range gives prospective buyers different choices according to household size, budget, and space requirements.</p>
+  <p>Sobha Aurelia is planned with <strong>2, 3, and 4 BHK apartments</strong>, with 2 BHK prices expected from <strong>₹1.2 Cr*</strong>. This range gives prospective buyers different choices according to household size, budget, and space requirements.</p>
 
   <div className="overflow-x-auto">
     <table className="w-full border-collapse border border-gray-300">
@@ -89,7 +87,7 @@ export default function WhyInvest() {
 
   <h3 className="text-xl font-bold">4. Proposed 25-Acre Development</h3>
 
-  <p>The planned <IntLink href="/master-plan"><strong>25-acre site</strong></IntLink> represents a sizeable development footprint. A larger residential parcel can allow for broader site planning, internal roads, landscaped areas, community spaces, parking, and lifestyle facilities.</p>
+  <p>The planned <strong>25-acre site</strong> represents a sizeable development footprint. A larger residential parcel can allow for broader site planning, internal roads, landscaped areas, community spaces, parking, and lifestyle facilities.</p>
 
   <p>The overall residential environment can be an important consideration alongside the individual apartment. The proposed project is expected to accommodate <strong>approximately 1,400 homes</strong>, although the final number remains subject to approvals and project documentation.</p>
 
@@ -101,7 +99,7 @@ export default function WhyInvest() {
 
   <h3 className="text-xl font-bold">6. Vastu-Oriented Apartment Planning</h3>
 
-  <p><ExtLink href={`${WIKI}Vastu_shastra`}>Vastu</ExtLink> considerations form part of the proposed planning approach for Sobha Aurelia apartments. This may be relevant to buyers who prefer homes designed around Vastu-oriented principles.</p>
+  <p>Vastu considerations form part of the proposed planning approach for Sobha Aurelia apartments. This may be relevant to buyers who prefer homes designed around Vastu-oriented principles.</p>
 
   <p>Alongside these considerations, the apartment layouts are expected to focus on practical space utilization, defined living zones, and convenient movement through the home.</p>
 
@@ -125,7 +123,7 @@ export default function WhyInvest() {
 
   <h3 className="text-xl font-bold">8. Existing and Future Connectivity</h3>
 
-  <p>Sarjapur benefits from an existing road network connecting it with several parts of Southeast Bangalore. Proposed public transport improvements, such as the expansion of <ExtLink href={`${WIKI}Namma_Metro`}>Namma Metro</ExtLink>, may provide additional connectivity options in the future.</p>
+  <p>Sarjapur benefits from an existing road network connecting it with several parts of Southeast Bangalore. Proposed public transport improvements, such as the expansion of Namma Metro, may provide additional connectivity options in the future.</p>
 
   <p>Future infrastructure should be treated as a potential advantage rather than a guarantee of property appreciation or rental returns. Proposed projects can be subject to changes in timelines, alignment, approvals, and implementation.</p>
 
@@ -140,7 +138,7 @@ export default function WhyInvest() {
   <ul className="list-disc space-y-2 pl-6">
     <li>Apartment configuration</li>
     <li>Vastu-oriented planning</li>
-    <li>Proposed <IntLink href="/amenities">amenities</IntLink></li>
+    <li>Proposed amenities</li>
     <li>Sarjapur's social infrastructure</li>
     <li>Connectivity to employment areas</li>
   </ul>
@@ -232,7 +230,7 @@ export default function WhyInvest() {
 
   <p>Sarjapur provides access to employment centres as well as schools, healthcare facilities, retail destinations, and other everyday services. The proposed 2, 3, and 4 BHK configuration mix also allows the project to address different segments of the premium residential market.</p>
 
-  <p>Before investing, buyers should review the final <IntLink href="/price">apartment price</IntLink>, payment schedule, applicable charges, <ExtLink href="https://rera.karnataka.gov.in/">RERA registration</ExtLink>, approvals, construction progress, and prevailing rental and resale conditions. These factors are important when determining whether the project aligns with an individual's financial and investment objectives.</p>
+  <p>Before investing, buyers should review the final apartment price, payment schedule, applicable charges, <ExtLink href="https://rera.karnataka.gov.in/">RERA registration</ExtLink>, approvals, construction progress, and prevailing rental and resale conditions. These factors are important when determining whether the project aligns with an individual's financial and investment objectives.</p>
 </div>
       </div>
     </section>

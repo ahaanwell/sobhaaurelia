@@ -89,11 +89,11 @@ export default function EMICalculator() {
         <div className="w-full h-px bg-gray-200 mb-5" />
         <div className="space-y-6 text-gray-800 mb-6">
   <p>
-    The <strong>Sobha Aurelia EMI Calculator</strong> can help prospective homebuyers estimate the <ExtLink href="https://en.wikipedia.org/wiki/Equated_monthly_installment">equated monthly installment (EMI)</ExtLink> payable on a <ExtLink href="https://en.wikipedia.org/wiki/Home_loan">home loan</ExtLink>. By entering the required loan amount, applicable interest rate, and preferred repayment period, buyers can get an approximate idea of their monthly EMI.
+    The <strong>Sobha Aurelia EMI Calculator</strong> can help prospective homebuyers estimate the equated monthly installment (EMI) payable on a home loan. By entering the required loan amount, applicable interest rate, and preferred repayment period, buyers can get an approximate idea of their monthly EMI.
   </p>
 
   <p>
-    For example, a buyer considering a <IntLink href="/floor-plan"><strong>2, 3, or 4 BHK apartment</strong></IntLink>, with 2 BHK prices expected from <IntLink href="/price"><strong>₹1.2 Cr*</strong></IntLink>, can enter an estimated loan amount and choose a suitable loan tenure to understand the potential monthly repayment. This can be useful when comparing different apartment configurations and planning the overall home-buying budget.
+    For example, a buyer considering a <strong>2, 3, or 4 BHK apartment</strong>, with 2 BHK prices expected from <strong>₹1.2 Cr*</strong>, can enter an estimated loan amount and choose a suitable loan tenure to understand the potential <IntLink href="/home-loan-down-payment-and-emi-calculation">monthly repayment</IntLink>. This can be useful when comparing different apartment configurations and planning the overall home-buying budget.
   </p>
 </div>
         <div className="grid grid-cols-1 lg:grid-cols-5 gap-6">

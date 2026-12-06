@@ -28,7 +28,7 @@ function AmenitiesPage() {
   </p>
 
   <p>
-    The final amenity list for Sobha Aurelia has not been provided in the available project information. Therefore, the facilities discussed below represent amenity categories that buyers may evaluate in a premium residential development. Their actual inclusion, specifications, placement, and availability should be confirmed from the latest official brochure, approved plans, and project documentation.
+    The final amenity list for Sobha Aurelia has not been provided in the available project information. Therefore, the facilities discussed below represent amenity categories that buyers may evaluate in a premium residential development. Their actual inclusion, specifications, placement, and availability should be confirmed from the latest official <IntLink href="/brochure">brochure</IntLink>, approved plans, and project documentation.
   </p>
 
   <h2 className="text-2xl font-bold">Sobha Aurelia Amenities Overview</h2>

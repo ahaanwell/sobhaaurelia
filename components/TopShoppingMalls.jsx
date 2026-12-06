@@ -1,17 +1,15 @@
 /* eslint-disable react/no-unescaped-entities */
-import { IntLink, ExtLink } from "./SeoLinks";
-
-const WIKI = "https://en.wikipedia.org/wiki/";
+import { IntLink } from "./SeoLinks";
 
 const malls = [
   { name: "Market Square Mall", distance: "~3–7 km", area: "Sarjapur Road" },
-  { name: "Soul Space Spirit Centro", distance: "~7–10 km", area: <ExtLink href={`${WIKI}Bellandur`}>Bellandur</ExtLink> },
-  { name: "Nexus Whitefield", distance: "~8–13 km", area: <ExtLink href={`${WIKI}Whitefield,_Bangalore`}>Whitefield</ExtLink> },
-  { name: <ExtLink href={`${WIKI}Phoenix_Marketcity_(Bangalore)`}>Phoenix Marketcity</ExtLink>, key: "Phoenix Marketcity", distance: "~12–18 km", area: <ExtLink href={`${WIKI}Mahadevapura`}>Mahadevapura</ExtLink> },
+  { name: "Soul Space Spirit Centro", distance: "~7–10 km", area: "Bellandur" },
+  { name: "Nexus Whitefield", distance: "~8–13 km", area: "Whitefield" },
+  { name: "Phoenix Marketcity", key: "Phoenix Marketcity", distance: "~12–18 km", area: "Mahadevapura" },
   { name: "VR Bengaluru", distance: "~12–18 km", area: "Whitefield" },
   { name: "Nexus Shantiniketan", distance: "~13–18 km", area: "Whitefield" },
   { name: "Brookefield Mall", distance: "~10–15 km", area: "Brookefield" },
-  { name: "Nexus Koramangala", distance: "~14–18 km", area: <ExtLink href={`${WIKI}Koramangala`}>Koramangala</ExtLink> },
+  { name: "Nexus Koramangala", distance: "~14–18 km", area: "Koramangala" },
   { name: "Central Mall, Bellandur", distance: "~6–10 km", area: "Bellandur" },
   { name: "Forum The Prestige City", distance: "Sarjapur Road", area: "Yamare / Sarjapur" },
 ];
@@ -40,11 +38,11 @@ export default function TopShoppingMalls() {
             />
         <div className="space-y-6 text-gray-800">
   <p>
-    <strong>Sarjapur Road</strong> has developed into a well-established residential and commercial corridor in <strong>Southeast <ExtLink href={`${WIKI}Bangalore`}>Bangalore</ExtLink></strong>, with access to shopping, dining and entertainment destinations both along the main road and in nearby <ExtLink href={`${WIKI}Whitefield,_Bangalore`}><strong>Whitefield</strong></ExtLink>, <ExtLink href={`${WIKI}Bellandur`}><strong>Bellandur</strong></ExtLink> and <ExtLink href={`${WIKI}Mahadevapura`}><strong>Mahadevapura</strong></ExtLink>. For residents of <IntLink href="/"><strong>Sobha Aurelia</strong></IntLink>, this means everyday shopping and weekend outings are both within easy reach.
+    <strong>Sarjapur Road</strong> has developed into a well-established residential and commercial corridor in <strong>Southeast Bangalore</strong>, with access to shopping, dining and entertainment destinations both along the main road and in nearby <strong>Whitefield</strong>, <strong>Bellandur</strong> and <strong>Mahadevapura</strong>. For residents of <strong>Sobha Aurelia</strong>, this means everyday shopping and weekend outings are both within easy reach.
   </p>
 
   <p>
-    From convenient neighbourhood shopping to large-format malls with fashion brands, restaurants, cinemas and entertainment facilities, residents around Sarjapur Road have several options for their everyday and weekend requirements. Read more about the wider <IntLink href="/location">Sobha Aurelia location and connectivity</IntLink>.
+    From convenient neighbourhood shopping to large-format malls with fashion brands, restaurants, cinemas and entertainment facilities, residents around Sarjapur Road have several options for their everyday and weekend requirements. Read more about the wider Sobha Aurelia location and connectivity.
   </p>
 
   <p>
@@ -85,7 +83,7 @@ export default function TopShoppingMalls() {
   <h3 className="text-xl font-bold">2. Soul Space Spirit Centro</h3>
 
   <p>
-    <strong>Soul Space Spirit Centro</strong> is located on the <ExtLink href={`${WIKI}Outer_Ring_Road,_Bangalore`}>Outer Ring Road</ExtLink> in <ExtLink href={`${WIKI}Bellandur`}><strong>Bellandur</strong></ExtLink>, about <strong>7–10 km</strong> away, and serves the wider Sarjapur Road and Southeast Bangalore residential catchment.
+    <strong>Soul Space Spirit Centro</strong> is located on the Outer Ring Road in <strong>Bellandur</strong>, about <strong>7–10 km</strong> away, and serves the wider Sarjapur Road and Southeast Bangalore residential catchment.
   </p>
 
   <p>
@@ -95,17 +93,17 @@ export default function TopShoppingMalls() {
   <h3 className="text-xl font-bold">3. Nexus Whitefield</h3>
 
   <p>
-    <strong>Nexus Whitefield</strong> is a major shopping destination on Whitefield Main Road in <ExtLink href={`${WIKI}Whitefield,_Bangalore`}><strong>Whitefield</strong></ExtLink>, roughly <strong>8–13 km</strong> away. The mall offers a broader selection of fashion, lifestyle, food and entertainment options than smaller neighbourhood retail centres.
+    <strong>Nexus Whitefield</strong> is a major shopping destination on Whitefield Main Road in <strong>Whitefield</strong>, roughly <strong>8–13 km</strong> away. The mall offers a broader selection of fashion, lifestyle, food and entertainment options than smaller neighbourhood retail centres.
   </p>
 
   <p>
-    It is accessible from Sarjapur Road through the connecting Whitefield and <ExtLink href={`${WIKI}Varthur`}>Varthur</ExtLink> corridors.
+    It is accessible from Sarjapur Road through the connecting Whitefield and Varthur corridors.
   </p>
 
   <h3 className="text-xl font-bold">4. Phoenix Marketcity</h3>
 
   <p>
-    <ExtLink href={`${WIKI}Phoenix_Marketcity_(Bangalore)`}><strong>Phoenix Marketcity</strong></ExtLink> in <ExtLink href={`${WIKI}Mahadevapura`}><strong>Mahadevapura</strong></ExtLink> is one of the larger shopping and entertainment destinations accessible from Southeast Bangalore, at around <strong>12–18 km</strong>.
+    <strong>Phoenix Marketcity</strong> in <strong>Mahadevapura</strong> is one of the larger shopping and entertainment destinations accessible from Southeast Bangalore, at around <strong>12–18 km</strong>.
   </p>
 
   <p>
@@ -139,13 +137,13 @@ export default function TopShoppingMalls() {
   </p>
 
   <p>
-    Its location makes it another accessible choice from Sarjapur Road for shopping, dining and entertainment, particularly for residents travelling toward the <ExtLink href={`${WIKI}International_Tech_Park,_Bangalore`}>ITPL</ExtLink> side of East Bangalore.
+    Its location makes it another accessible choice from Sarjapur Road for shopping, dining and entertainment, particularly for residents travelling toward the ITPL side of East Bangalore.
   </p>
 
   <h3 className="text-xl font-bold">8. Nexus Koramangala</h3>
 
   <p>
-    <strong>Nexus Koramangala</strong> is located on <ExtLink href={`${WIKI}Hosur_Road`}>Hosur Road</ExtLink> in <ExtLink href={`${WIKI}Koramangala`}><strong>Koramangala</strong></ExtLink> and is a longer-distance shopping option from Sarjapur Road, at around <strong>14–18 km</strong>.
+    <strong>Nexus Koramangala</strong> is located on Hosur Road in <strong>Koramangala</strong> and is a longer-distance shopping option from Sarjapur Road, at around <strong>14–18 km</strong>.
   </p>
 
   <p>
@@ -165,7 +163,7 @@ export default function TopShoppingMalls() {
   <h3 className="text-xl font-bold">10. Forum The Prestige City</h3>
 
   <p>
-    <strong>Forum The Prestige City</strong> is located along the <strong>Sarjapur–<ExtLink href={`${WIKI}Marathahalli`}>Marathahalli</ExtLink> Road</strong> at Yamare. Its location within the <ExtLink href={`${WIKI}Sarjapur`}>Sarjapur</ExtLink> growth corridor makes it particularly relevant to residents in the southern and eastern parts of the area.
+    <strong>Forum The Prestige City</strong> is located along the <strong>Sarjapur–Marathahalli Road</strong> at Yamare. Its location within the Sarjapur growth corridor makes it particularly relevant to residents in the southern and eastern parts of the area.
   </p>
 
   <p>
@@ -179,7 +177,7 @@ export default function TopShoppingMalls() {
   </p>
 
   <p>
-    The corridor therefore offers a combination of <strong>convenient local shopping and larger destination malls</strong>, allowing residents of <strong>Sobha Aurelia</strong> to choose between quick everyday purchases and longer weekend outings. Inside the project itself, residents can also look forward to the planned <IntLink href="/amenities">Sobha Aurelia amenities</IntLink>.
+    The corridor therefore offers a combination of <strong>convenient local shopping and larger destination malls</strong>, allowing residents of <strong>Sobha Aurelia</strong> to choose between quick everyday purchases and longer weekend outings. Inside the project itself, residents can also look forward to the planned Sobha Aurelia amenities.
   </p>
 </div>
       </div>

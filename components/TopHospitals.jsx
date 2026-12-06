@@ -1,7 +1,5 @@
 /* eslint-disable react/no-unescaped-entities */
-import { IntLink, ExtLink } from "./SeoLinks";
-
-const WIKI = "https://en.wikipedia.org/wiki/";
+import { IntLink } from "./SeoLinks";
 
 const hospitals = [
   { name: "Motherhood Hospital", distance: "~6–10 km", area: "Sarjapur Road" },
@@ -40,11 +38,11 @@ export default function TopHospitals() {
             />
         <div className="space-y-6 text-gray-800">
   <p>
-    Healthcare accessibility is an important consideration for homebuyers, particularly for families looking at long-term residential communities. <IntLink href="/"><strong>Sobha Aurelia</strong></IntLink> is proposed in <ExtLink href={`${WIKI}Sarjapur`}><strong>Sarjapur</strong></ExtLink>, an area with access to hospitals and medical facilities across <strong>Sarjapur Road</strong>, <ExtLink href={`${WIKI}Bellandur`}><strong>Bellandur</strong></ExtLink> and the surrounding <strong>Southeast <ExtLink href={`${WIKI}Bangalore`}>Bangalore</ExtLink></strong> corridor.
+    Healthcare accessibility is an important consideration for homebuyers, particularly for families looking at long-term residential communities. <strong>Sobha Aurelia</strong> is proposed in <strong>Sarjapur</strong>, an area with access to hospitals and medical facilities across <strong>Sarjapur Road</strong>, Bellandur and the surrounding <strong>Southeast Bangalore</strong> corridor.
   </p>
 
   <p>
-    The following <strong>hospitals near Sobha Aurelia</strong> represent some of the notable healthcare facilities that prospective residents can consider around the broader <IntLink href="/location">Sobha Aurelia location</IntLink>. Distances are <strong>approximate road distances</strong> and may vary depending on the exact project entry point, route and traffic conditions.
+    The following <strong>hospitals near Sobha Aurelia</strong> represent some of the notable healthcare facilities that prospective residents can consider around the broader Sobha Aurelia location. Distances are <strong>approximate road distances</strong> and may vary depending on the exact project entry point, route and traffic conditions.
   </p>
 
   <div className="overflow-x-auto">
@@ -60,7 +58,7 @@ export default function TopHospitals() {
         {hospitals.map((hospital) => (
           <tr key={hospital.name}>
             <td className="border border-gray-300 px-4 py-3 font-semibold">
-              {hospital.wiki ? <ExtLink href={`${WIKI}${hospital.wiki}`}>{hospital.name}</ExtLink> : hospital.name}
+              {hospital.name}
             </td>
             <td className="border border-gray-300 px-4 py-3">{hospital.distance}</td>
             <td className="border border-gray-300 px-4 py-3">{hospital.area}</td>
@@ -79,31 +77,31 @@ export default function TopHospitals() {
   <h3 className="text-xl font-bold">2. Manipal Hospital, Sarjapur Road</h3>
 
   <p>
-    <ExtLink href={`${WIKI}Manipal_Hospitals`}><strong>Manipal Hospitals</strong></ExtLink> Sarjapur Road is a major multispeciality hospital serving residents of <strong>Sarjapur Road</strong>, <strong>Bellandur</strong> and surrounding parts of Southeast Bangalore. The facility provides access to a broad range of medical specialities and is approximately <strong>10–14 km</strong> from Sobha Aurelia by road.
+    <strong>Manipal Hospitals</strong> Sarjapur Road is a major multispeciality hospital serving residents of <strong>Sarjapur Road</strong>, <strong>Bellandur</strong> and surrounding parts of Southeast Bangalore. The facility provides access to a broad range of medical specialities and is approximately <strong>10–14 km</strong> from Sobha Aurelia by road.
   </p>
 
   <h3 className="text-xl font-bold">3. Apollo Hospitals, Sarjapur Road</h3>
 
   <p>
-    <ExtLink href={`${WIKI}Apollo_Hospitals`}><strong>Apollo Hospitals</strong></ExtLink> Sarjapur Road is located along <strong>Sarjapur Road</strong> near Decathlon and provides multispeciality healthcare services. Its location makes it accessible to residential communities along the Sarjapur corridor. The approximate road distance from Sobha Aurelia is <strong>9–13 km</strong>.
+    <strong>Apollo Hospitals</strong> Sarjapur Road is located along <strong>Sarjapur Road</strong> near Decathlon and provides multispeciality healthcare services. Its location makes it accessible to residential communities along the Sarjapur corridor. The approximate road distance from Sobha Aurelia is <strong>9–13 km</strong>.
   </p>
 
   <h3 className="text-xl font-bold">4. SPARSH Hospital, Sarjapur Road</h3>
 
   <p>
-    <strong>SPARSH Hospital</strong> Sarjapur Road is located on Sarjapur Main Road in the <ExtLink href={`${WIKI}Carmelaram`}><strong>Carmelaram</strong></ExtLink> area. The hospital provides specialised medical and surgical care and adds another established healthcare option for residents in the broader Sarjapur and Southeast Bangalore region. It is approximately <strong>10–14 km</strong> from Sobha Aurelia.
+    <strong>SPARSH Hospital</strong> Sarjapur Road is located on Sarjapur Main Road in the <strong>Carmelaram</strong> area. The hospital provides specialised medical and surgical care and adds another established healthcare option for residents in the broader Sarjapur and Southeast Bangalore region. It is approximately <strong>10–14 km</strong> from Sobha Aurelia.
   </p>
 
   <h3 className="text-xl font-bold">5. Cloudnine Hospital, Sarjapur Road</h3>
 
   <p>
-    <ExtLink href={`${WIKI}Cloudnine`}><strong>Cloudnine Hospital</strong></ExtLink> Sarjapur Road is situated in the Kaikondrahalli area along <strong>Sarjapur Road</strong>. The facility focuses strongly on maternity, gynaecology, fertility, paediatric and neonatal care. The hospital is approximately <strong>11–15 km</strong> from the proposed Sobha Aurelia development.
+    <strong>Cloudnine Hospital</strong> Sarjapur Road is situated in the Kaikondrahalli area along <strong>Sarjapur Road</strong>. The facility focuses strongly on maternity, gynaecology, fertility, paediatric and neonatal care. The hospital is approximately <strong>11–15 km</strong> from the proposed Sobha Aurelia development.
   </p>
 
   <h3 className="text-xl font-bold">6. Kshema Hospital</h3>
 
   <p>
-    <strong>Kshema Hospital</strong> is located near <ExtLink href={`${WIKI}Kodathi`}><strong>Kodathi</strong></ExtLink> Gate along the <strong>Sarjapur–<ExtLink href={`${WIKI}Marathahalli`}>Marathahalli</ExtLink> Road</strong> corridor. It provides another healthcare option for residents living in the Sarjapur and surrounding residential areas. The approximate distance from Sobha Aurelia is <strong>7–11 km</strong>.
+    <strong>Kshema Hospital</strong> is located near <strong>Kodathi</strong> Gate along the <strong>Sarjapur–Marathahalli Road</strong> corridor. It provides another healthcare option for residents living in the Sarjapur and surrounding residential areas. The approximate distance from Sobha Aurelia is <strong>7–11 km</strong>.
   </p>
 
   <h3 className="text-xl font-bold">7. Snehadaan Hospital</h3>
@@ -115,7 +113,7 @@ export default function TopHospitals() {
   <h3 className="text-xl font-bold">8. Sakra World Hospital</h3>
 
   <p>
-    <strong>Sakra World Hospital</strong> is a major hospital located toward the <strong>Bellandur</strong> and <ExtLink href={`${WIKI}Outer_Ring_Road,_Bangalore`}>Outer Ring Road</ExtLink> side of Southeast Bangalore. It provides access to tertiary healthcare services and is approximately <strong>14–18 km</strong> from Sobha Aurelia. It is also listed among the healthcare facilities serving the wider Sarjapur Road area.
+    <strong>Sakra World Hospital</strong> is a major hospital located toward the <strong>Bellandur</strong> and Outer Ring Road side of Southeast Bangalore. It provides access to tertiary healthcare services and is approximately <strong>14–18 km</strong> from Sobha Aurelia. It is also listed among the healthcare facilities serving the wider Sarjapur Road area.
   </p>
 
   <h3 className="text-xl font-bold">9. Bangalore Gastro Centre Hospitals</h3>
@@ -127,7 +125,7 @@ export default function TopHospitals() {
   <h3 className="text-xl font-bold">10. Narayana Health City</h3>
 
   <p>
-    <ExtLink href={`${WIKI}Narayana_Health`}><strong>Narayana Health City</strong></ExtLink> in <ExtLink href={`${WIKI}Bommasandra`}><strong>Bommasandra</strong></ExtLink> is a larger healthcare destination accessible from the broader Southeast Bangalore region. It provides access to specialised and tertiary medical services and can be considered for more advanced healthcare requirements. The approximate road distance from Sobha Aurelia is <strong>18–24 km</strong>, depending on the route.
+    <strong>Narayana Health City</strong> in <strong>Bommasandra</strong> is a larger healthcare destination accessible from the broader Southeast Bangalore region. It provides access to specialised and tertiary medical services and can be considered for more advanced healthcare requirements. The approximate road distance from Sobha Aurelia is <strong>18–24 km</strong>, depending on the route.
   </p>
 
   <h3 className="text-xl font-bold">Healthcare Connectivity Around Sobha Aurelia</h3>
@@ -137,7 +135,7 @@ export default function TopHospitals() {
   </p>
 
   <p>
-    For routine medical requirements, several facilities are available along Sarjapur Road and in nearby neighbourhoods. Larger hospitals toward Bellandur, the Outer Ring Road and Bommasandra provide additional options for specialised and tertiary healthcare. See the <IntLink href="/master-plan">Sobha Aurelia master plan</IntLink> for how the <strong>~25-acre</strong> community itself is laid out.
+    For routine medical requirements, several facilities are available along Sarjapur Road and in nearby neighbourhoods. Larger hospitals toward Bellandur, the Outer Ring Road and Bommasandra provide additional options for specialised and tertiary healthcare. The <strong>~25-acre</strong> community itself is laid out in the Sobha Aurelia master plan.
   </p>
 </div>
       </div>

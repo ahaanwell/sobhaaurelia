@@ -33,7 +33,7 @@ const highlights = [
   {
     icon: <FaVectorSquare className="text-3xl text-primary" />,
     label: "Unit Sizes",
-    value: "On Request",
+    value: "1,200–2,680 sq. ft.",
   },
   {
     icon: <FaDoorOpen className="text-3xl text-primary" />,
@@ -110,28 +110,61 @@ export default function ProjectHighlights() {
           ))}
         </div>
         <div className="space-y-6 text-gray-800">
-  <h2 className="text-2xl font-bold mt-6">
-    Sobha Aurelia Bangalore: Premium Homes in Sarjapur
+  <div className="space-y-4">
+    <h2 className="text-2xl font-bold mt-6 text-center">
+    Sobha Aurelia Bangalore: Premium Homes in Mullur, Sarjapur Road
   </h2>
 
   <p>
-    <IntLink href="/about"><strong>Sobha Aurelia</strong></IntLink> by <ExtLink href="https://www.sobha.com/"><strong>Sobha Limited</strong></ExtLink> is a proposed premium residential development in <ExtLink href="https://en.wikipedia.org/wiki/Sarjapur"><strong>Sarjapur</strong></ExtLink>, <ExtLink href="https://en.wikipedia.org/wiki/Bangalore"><strong>Bangalore</strong></ExtLink>, planned across <IntLink href="/master-plan"><strong>approximately 25 acres</strong></IntLink>. The project is expected to offer <IntLink href="/floor-plan"><strong>2, 3, and 4 BHK apartments</strong></IntLink>, with an estimated development of <strong>around 1,400 residential units</strong> and prices starting from <IntLink href="/price"><strong>₹1.2 Cr*</strong></IntLink>. Its scale and proposed configuration are intended to create a spacious residential community for homebuyers looking for modern living in one of Southeast Bangalore's established growth corridors.
+    <IntLink href="/"><strong>Sobha Aurelia</strong></IntLink> by <ExtLink href="https://www.sobha.com/"><strong>Sobha Limited</strong></ExtLink> is a proposed premium residential development in <b>Mullur</b>, <IntLink href="https://www.sobhaaurelia.com/sarjapur"><strong>Sarjapur Road</strong></IntLink>, <ExtLink href="https://en.wikipedia.org/wiki/Bangalore"><strong>Bangalore</strong></ExtLink>, planned across approximately 25 acres. The project is expected to offer 2, 3, and 4 BHK apartments, with an estimated development of <strong>around 1,400 residential units</strong> and prices starting from <IntLink href="/price"><strong>₹1.2 Cr*</strong></IntLink>. Its scale and proposed configuration are intended to create a spacious residential community for homebuyers looking for modern living in one of Southeast Bangalore's established growth corridors.
   </p>
 
   <p>
-    The planned development is expected to combine residential spaces with landscaped areas, internal infrastructure, and shared <IntLink href="/amenities">lifestyle amenities</IntLink>. With different apartment configurations, Sobha Aurelia may cater to a range of household requirements, from smaller families looking for practical layouts to larger families seeking additional bedrooms and generous living areas.
+    The planned development is expected to combine residential spaces with landscaped areas, internal infrastructure, and shared lifestyle amenities. With different apartment configurations, Sobha Aurelia may cater to a range of household requirements, from smaller families looking for practical layouts to larger families seeking additional bedrooms and generous living areas.
   </p>
 
   <p>
     At the current stage, the project is still under development and some details should be treated as provisional. The indicative possession timeline is <strong>December 2032</strong>, but the final schedule will depend on statutory approvals, project progress, construction, and the official project documentation. Apartment dimensions, tower configurations, floor plans, pricing, amenities, and other specifications may also be revised before the project reaches its final approved form.
   </p>
+  </div>
 
-  <h2 className="text-2xl font-bold">
+  <div className="space-y-4">
+    <h3 className="text-xl font-bold">
+      Unit Details
+  </h3>
+   <ul className="list-disc space-y-2 pl-6">
+    <li><strong>2 BHK:</strong> 1,200 to 1,300 sq. ft. | ₹1.2 Cr* onwards</li>
+    <li><strong>3 BHK:</strong> 1,600 to 1,900 sq. ft. | ₹1.6 Cr* onwards</li>
+    <li><strong>4 BHK:</strong> 2,100 to 2,680 sq. ft. | ₹2.1 Cr* onwards</li>
+   </ul>
+   <p className="text-sm">Prices are indicative and subject to the developer's official price list and cost sheet.</p>
+  </div>
+
+  <div className="space-y-4 text-gray-800">
+  <h3 className="text-xl font-bold">USPs: Why Should You Buy an Apartment in Sobha Aurelia?</h3>
+
+  <p><strong>Sobha Aurelia</strong> is a premium residential project by Sobha Limited, located in Mullur, Sarjapur Road, Bangalore. Spread across 25 acres, the gated community is planned with 8 high-rise towers, landscaped open spaces, modern amenities, and spacious 2, 3, and 4 BHK apartments.</p>
+
+  <ul className="list-disc space-y-2 pl-6">
+    <li><strong>25-acre gated community:</strong> Features 8 residential towers and approximately 1,400 planned apartments with landscaped gardens and central green spaces.</li>
+    <li><strong>High-rise towers:</strong> Planned with a 2B+G+30 floor structure, offering elevated homes while retaining more open space at ground level.</li>
+    <li><strong>Spacious 2, 3 and 4 BHK apartments:</strong> Proposed apartment sizes range from approximately 1,200 to 2,680 sq. ft. to suit different family needs.</li>
+    <li><strong>25,000 sq. ft. clubhouse:</strong> Planned facilities include a swimming pool, gym, yoga pavilion, mini theatre, indoor games room, and aerobics room.</li>
+    <li><strong>Lifestyle amenities:</strong> Dedicated fitness, sports, and recreational spaces are planned for residents of different age groups.</li>
+    <li><strong>Landscaped open spaces:</strong> Central greens, gardens, and walking areas are designed to support outdoor activities and community living.</li>
+    <li><strong>Family-friendly environment:</strong> Planned recreational areas and open spaces provide opportunities for children, adults, and senior residents.</li>
+    <li><strong>Mullur, Sarjapur Road location:</strong> Offers access to Sarjapur Main Road, nearby social infrastructure, and major IT hubs across the Sarjapur–ORR–Whitefield corridor.</li>
+    <li><strong>Developed by Sobha Limited:</strong> The project comes from an established real estate developer with experience in residential construction.</li>
+  </ul>
+</div>
+
+  <div className="space-y-4">
+    <h3 className="text-xl font-bold">
     Sobha Aurelia Location in Sarjapur
-  </h2>
+  </h3>
 
   <p>
-    One of the key aspects of <strong>Sobha Aurelia</strong> is its proposed <IntLink href="/location"><strong>location in Sarjapur</strong></IntLink>, an important residential and employment corridor in <strong>Southeast Bangalore</strong>. Sarjapur has experienced significant residential development over the years, supported by its connectivity to employment districts, educational institutions, healthcare facilities, retail destinations, and other everyday conveniences.
+    One of the key aspects of <strong>Sobha Aurelia</strong> is its proposed location in Sarjapur, an important residential and employment corridor in <strong>Southeast Bangalore</strong>. Sarjapur has experienced significant residential development over the years, supported by its connectivity to employment districts, educational institutions, healthcare facilities, retail destinations, and other everyday conveniences.
   </p>
 
   <p>
@@ -139,15 +172,17 @@ export default function ProjectHighlights() {
   </p>
 
   <p>
-    Sobha Aurelia is planned within this broader Sarjapur residential market, where new communities continue to emerge alongside established neighbourhoods. Buyers evaluating the project may therefore wish to consider both the proposed development and the wider infrastructure available around Sarjapur.
+    Sobha Aurelia is planned within this broader Sarjapur residential market, where <IntLink href="/upcoming-projects-in-sarjapur">new communities continue to emerge</IntLink> alongside established neighbourhoods. Buyers evaluating the project may therefore wish to consider both the proposed development and the wider infrastructure available around Sarjapur.
   </p>
+  </div>
 
-  <h2 className="text-2xl font-bold">
+  <div className="space-y-4">
+    <h3 className="text-xl font-bold">
     Proposed Apartment Configurations
-  </h2>
+  </h3>
 
   <p>
-    Sobha Aurelia is expected to include <IntLink href="/floor-plan"><strong>2, 3, and 4 BHK apartments</strong></IntLink>, providing multiple configuration options for different household requirements.
+    Sobha Aurelia is expected to include <strong>2, 3, and 4 BHK apartments</strong>, providing multiple configuration options for different household requirements.
   </p>
 
   <p>
@@ -157,34 +192,40 @@ export default function ProjectHighlights() {
   <p>
     The larger <strong>4 BHK residences</strong> are intended for buyers looking for more expansive homes with additional private and common living areas. The suitability of each configuration will ultimately depend on the final apartment sizes, layouts, specifications, and pricing released by the developer.
   </p>
+  </div>
 
-  <h2 className="text-2xl font-bold">
+  <div className="space-y-4">
+    <h3 className="text-xl font-bold">
     Planned Community Development
-  </h2>
+  </h3>
 
   <p>
     With an estimated land parcel of <strong>around 25 acres</strong>, the proposed development has scope for a planned residential community rather than a standalone apartment building. The overall site planning may incorporate residential towers, landscaped zones, internal roads, open areas, recreational spaces, and common facilities.
   </p>
 
   <p>
-    The final distribution of these components will depend on the approved <IntLink href="/master-plan">master plan</IntLink> and project documentation. As the development progresses, buyers should refer to officially released plans and approvals when evaluating the actual open spaces, amenities, tower arrangements, apartment sizes, and other project specifications.
+    The final distribution of these components will depend on the approved master plan and project documentation. As the development progresses, buyers should refer to officially released plans and approvals when evaluating the actual open spaces, amenities, tower arrangements, apartment sizes, and other project specifications.
   </p>
+  </div>
 
-  <h2 className="text-2xl font-bold">
+  <div className="space-y-4">
+    <h3 className="text-xl font-bold">
     Expected Possession Timeline
-  </h2>
+  </h3>
 
   <p>
-    The currently indicated possession timeline for Sobha Aurelia is <strong>December 2032</strong>. Since the project is still at an early stage, this timeline should be considered indicative until the project receives the required approvals and the developer publishes the applicable statutory and project documentation.
+    The currently indicated <IntLink href="/possession-date">possession timeline</IntLink> for Sobha Aurelia is <strong>December 2032</strong>. Since the project is still at an early stage, this timeline should be considered indicative until the project receives the required approvals and the developer publishes the applicable statutory and project documentation.
   </p>
 
   <p>
-    Construction schedules can change depending on approvals, development milestones, and other project-related factors. Buyers should verify the officially registered possession date and other contractual details before making a purchase decision.
+    <IntLink href="/construction-update">Construction schedules</IntLink> can change depending on approvals, development milestones, and other project-related factors. Buyers should verify the officially registered possession date and other contractual details before making a purchase decision.
   </p>
+  </div>
 
-  <h2 className="text-2xl font-bold">
+  <div className="space-y-4">
+    <h3 className="text-xl font-bold">
     Information Buyers Should Verify
-  </h2>
+  </h3>
 
   <p>
     As Sobha Aurelia is a proposed development, not every project detail should be treated as final at this stage. Information such as the estimated unit count, land area, apartment configurations, pricing, tower structure, floor plans, amenities, possession schedule, and RERA registration should be checked against official documentation, including the <ExtLink href="https://rera.karnataka.gov.in/">Karnataka RERA portal</ExtLink>, as it becomes available.
@@ -197,6 +238,73 @@ export default function ProjectHighlights() {
   <p>
     For prospective buyers, it is important to distinguish between preliminary project information and details confirmed through approved plans, statutory records, and official agreements. Checking the latest documentation before booking or making any financial commitment can help ensure that the information being considered reflects the project's approved and registered status.
   </p>
+  </div>
+
+  <div className="space-y-4">
+    <h3 className="text-xl font-bold">
+      Key Project Dates
+  </h3>
+   <ul className="list-disc space-y-2 pl-6">
+    <li>
+      <strong>Pre-Launch and Booking:</strong> November 2026 (Anticipated)
+    </li>
+    <li>
+    <strong>Proposed Project Launch:</strong> January 2027
+    </li>
+    <li>
+      <strong>Proposed Completion Date:</strong> December 2032
+    </li>
+   </ul>
+  </div>
+
+  <div className="space-y-4">
+    <h3 className="text-xl font-bold">
+      RERA
+  </h3>
+  <p>
+    Sobha Aurelia <IntLink href="/rera">RERA registration details</IntLink> are subject to approval by the Karnataka Real Estate Regulatory Authority (K-RERA). The official RERA registration number and project details should be updated once the developer completes the registration process and receives approval. Prospective buyers are advised to check the latest RERA status and verify the registered project details before making any booking or financial commitment.
+  </p>
+  </div>
+
+  <div className="space-y-4">
+    <h3 className="text-xl font-bold">
+    Reviews
+  </h3>
+  <p>
+    <IntLink href="/reviews">Sobha Aurelia Reviews</IntLink> focus on key aspects of the upcoming residential project, including its location in Mullur, Sarjapur Road, 25-acre gated community, planned high-rise towers, and spacious 2, 3, and 4 BHK apartments. The proposed development also includes a 25,000 sq. ft. clubhouse, landscaped open spaces, and lifestyle amenities. Homebuyers evaluating Sobha Aurelia should review verified customer feedback, official project specifications, pricing details, and construction updates before making a purchase decision.
+  </p>
+  </div>
+
+  <div className="space-y-4">
+    <h3 className="text-xl font-bold">
+    Brochure
+  </h3>
+  <p>
+    <IntLink href="/brochure">Sobha Aurelia Brochure</IntLink> is expected to provide detailed information about the residential development, including its master plan, apartment floor plans, tower configuration, architectural specifications, clubhouse facilities, and planned amenities. The brochure will help prospective buyers understand the project layout, apartment options, and development features. Interested homebuyers can request the latest official brochure from the developer or an authorised sales representative.
+  </p>
+  </div>
+
+  <div className="space-y-4">
+    <h3 className="text-xl font-bold">
+    Payment Plan
+  </h3>
+  <p>
+    <IntLink href="/payment-plan">Sobha Aurelia Payment Plan</IntLink> will outline the installment schedule for purchasing an apartment, including payments at booking, agreement, construction milestones, and possession. The final payment structure will depend on the developer's approved price list and applicable project terms. Buyers should obtain the official payment schedule before confirming an apartment.
+  </p>
+  </div>
+
+  <div className="space-y-4">
+    <h3 className="text-xl font-bold">
+      About EOI Booking
+  </h3>
+  <p>
+    The Expression of Interest (EOI) process for Sobha Aurelia allows interested homebuyers to register their interest before the project's <IntLink href="/launch-date">official launch</IntLink>. EOI registration procedures, apartment allocation priority, applicable benefits, and <IntLink href="/are-sobha-aurelia-booking-and-eoi-amounts-refundable">refund conditions</IntLink> will depend on the developer's official announcement and terms.
+  </p>
+   <ul className="list-disc space-y-2 pl-6">
+    <li><strong>EOI Amount:</strong> ₹5 Lakh (Refundable, subject to applicable terms and conditions).</li>
+   </ul>
+  </div>
+
 </div>
       </div>
     </section>

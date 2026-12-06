@@ -21,7 +21,7 @@ export default function MasterPlanSection() {
         <div className="w-full h-px bg-gray-200 mb-5" />
         <div className="space-y-6 text-gray-800 mb-6">
   <p>
-    The proposed <IntLink href="/master-plan"><strong>Sobha Aurelia master plan</strong></IntLink> is expected to cover approximately <strong>25 acres</strong> in <ExtLink href="https://en.wikipedia.org/wiki/Sarjapur"><strong>Sarjapur</strong></ExtLink>, providing the overall framework for a residential community of <strong>around 1,400 homes</strong>. The site is planned to accommodate apartment towers along with internal roads, landscaped areas, open spaces, parking, recreational zones, and shared community facilities.
+    The proposed <IntLink href="/master-plan"><strong>Sobha Aurelia master plan</strong></IntLink> is expected to cover approximately <strong>25 acres</strong> in <strong>Sarjapur</strong>, providing the overall framework for a residential community of <strong>around 1,400 homes</strong>. The site is planned to accommodate apartment towers along with internal roads, landscaped areas, open spaces, parking, recreational zones, and shared community facilities.
   </p>
 
   <p>
@@ -57,7 +57,7 @@ export default function MasterPlanSection() {
       <strong>Approximately 25-acre site:</strong> The proposed development is planned across around 25 acres, allowing space for residential buildings, open areas, landscaping, and common facilities.
     </li>
     <li>
-      <strong>2, 3 and 4 BHK residences:</strong> The project is planned to offer multiple apartment configurations intended for different household requirements. See the <IntLink href="/floor-plan">floor plans</IntLink>.
+      <strong>2, 3 and 4 BHK residences:</strong> The project is planned to offer multiple apartment configurations intended for different household requirements. See the floor plans.
     </li>
     <li>
       <strong>Around 1,400 apartments:</strong> The development is expected to comprise approximately 1,400 residential units.
@@ -69,7 +69,7 @@ export default function MasterPlanSection() {
       <strong>Internal roads and pathways:</strong> Internal circulation will connect the entrance, residential towers, parking areas, and common facilities.
     </li>
     <li>
-      <strong>Community amenities:</strong> Recreational and lifestyle <IntLink href="/amenities">amenities</IntLink> are expected to form part of the residential development, subject to the final approved plan.
+      <strong>Community amenities:</strong> Recreational and lifestyle amenities are expected to form part of the residential development, subject to the final approved plan.
     </li>
     <li>
       <strong>Residential tower arrangement:</strong> The approved layout will determine the exact location and orientation of the apartment towers in relation to open spaces and amenities.

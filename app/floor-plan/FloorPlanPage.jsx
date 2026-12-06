@@ -39,7 +39,7 @@ function FloorPlanPage() {
           <DownloadActions/>
           <div className="space-y-6 text-gray-800 mt-6">
   <p>
-    The <strong>Sobha Aurelia Floor Plan</strong> provides an overview of the proposed apartment layouts at this residential development in <ExtLink href="https://en.wikipedia.org/wiki/Sarjapur"><strong>Sarjapur</strong></ExtLink>, <ExtLink href="https://en.wikipedia.org/wiki/Bangalore"><strong>Bangalore</strong></ExtLink>. Developed by <ExtLink href="https://www.sobha.com/"><strong>Sobha Limited</strong></ExtLink>, <IntLink href="/"><strong>Sobha Aurelia</strong></IntLink> is planned over <IntLink href="/master-plan"><strong>approximately 25 acres</strong></IntLink> and is expected to offer <strong>2, 3 and 4 BHK apartments</strong> for different household requirements, with 2 BHK prices expected from <IntLink href="/price"><strong>₹1.2 Cr*</strong></IntLink>.
+    The <strong>Sobha Aurelia Floor Plan</strong> provides an overview of the proposed <IntLink href="/apartments">apartment layouts</IntLink> at this residential development in <ExtLink href="https://en.wikipedia.org/wiki/Sarjapur"><strong>Sarjapur</strong></ExtLink>, <ExtLink href="https://en.wikipedia.org/wiki/Bangalore"><strong>Bangalore</strong></ExtLink>. Developed by <ExtLink href="https://www.sobha.com/"><strong>Sobha Limited</strong></ExtLink>, <IntLink href="/"><strong>Sobha Aurelia</strong></IntLink> is planned over <IntLink href="/master-plan"><strong>approximately 25 acres</strong></IntLink> and is expected to offer <strong>2, 3 and 4 BHK apartments</strong> for different household requirements, with 2 BHK prices expected from <IntLink href="/price"><strong>₹1.2 Cr*</strong></IntLink>.
   </p>
 
   <p>
@@ -90,7 +90,7 @@ function FloorPlanPage() {
   </p>
 
   <p>
-    At present, the available project information confirms the proposed configurations but does not provide verified <strong>carpet areas, super built-up areas or individual room dimensions</strong>. These measurements should therefore be checked against the official floor plans and project documents once they are released.
+    At present, the available project information confirms the proposed configurations but does not provide verified <IntLink href="/carpet-area-vs-super-built-up-area"><strong>carpet areas or super built-up areas</strong></IntLink> or individual room dimensions. These measurements should therefore be checked against the official floor plans and project documents once they are released.
   </p>
 
   <h2 className="text-2xl font-bold">2 BHK Apartment Floor Plan at Sobha Aurelia</h2>
@@ -223,7 +223,7 @@ function FloorPlanPage() {
   <h3 className="text-xl font-bold">Other Floor Plan Factors to Review</h3>
 
   <p>
-    Before finalising an apartment, buyers should also examine the orientation of the unit, window locations, ventilation, natural-light access, balcony positioning and service areas.
+    Before finalising an apartment, buyers should also examine the orientation of the unit, window locations, ventilation, <IntLink href="/which-apartment-facing-is-best-for-natural-light-and-ventilation">natural-light access</IntLink>, balcony positioning and service areas.
   </p>
 
   <p>

@@ -18,8 +18,10 @@ import TopShoppingMalls from "@/components/TopShoppingMalls";
 import TopSobhaProjects from "@/components/TopSobhaProjects";
 import WhyInvest from "@/components/WhyInvest";
 import BangaloreSection from "@/components/BangaloreSection";
+import MullurSection from "@/components/MullurSection";
 const KEYWORDS = [
   "Sobha Aurelia",
+  "Sobha Aurelia Mullur",
   "Sobha Aurelia Sarjapur Road",
   "Sobha Aurelia new launch",
   "Sobha Aurelia pre launch",
@@ -40,14 +42,15 @@ export const metadata = buildMetadata({
   keywords: KEYWORDS,
 });
 
-// Mirrors the questions shown in components/FaqSection.jsx, minus the Vastu and BHK
-// questions, since floor plan features and configurations may change.
+// Keep these questions and answers in sync with components/FaqSection.jsx for FAQ metadata.
 const FAQS = [
-  ["Where is Sobha Aurelia located?", "Sobha Aurelia is proposed in Sarjapur, south-east Bangalore, a residential corridor with access to IT hubs, schools, hospitals and major roads."],
-  ["How large is the Sobha Aurelia project?", "The development covers approximately 25 acres in Sarjapur, with around 1,400 apartments planned."],
-  ["What is the proposed possession date of Sobha Aurelia?", "Handover is currently indicated for December 2032. The binding date will be the one in the RERA registration and the Agreement for Sale."],
-  ["Why is Sarjapur a suitable location for working professionals?", "Sarjapur connects to the Sarjapur IT corridor, the Outer Ring Road, Whitefield and Electronic City, so it suits people working across several tech hubs."],
-  ["What should buyers verify before booking Sobha Aurelia?", "Check the RERA details, approved plans, specifications, payment schedule, Agreement for Sale, all charges and the possession date in the official documents."],
+  ["Where is Sobha Aurelia located?", "Sobha Aurelia is proposed in Sarjapur, Bangalore, a prominent residential corridor with connectivity to major employment hubs, educational institutions, healthcare facilities, shopping areas and important road networks. See the Sobha Aurelia location page for details."],
+  ["What BHK configurations are planned at Sobha Aurelia?", "Sobha Aurelia is planned to offer 2, 3 and 4 BHK apartments, with 2 BHK prices expected from ₹1.2 Cr*. These configurations are intended to provide options for different family sizes, lifestyle preferences and space requirements."],
+  ["How large is the Sobha Aurelia project?", "The proposed Sobha Aurelia development covers approximately 25 acres in Sarjapur, with around 1,400 apartments planned. The large land parcel is planned as a sizeable residential community with apartments and associated common spaces."],
+  ["What is the proposed possession date of Sobha Aurelia?", "The currently indicated possession timeline for Sobha Aurelia is December 2032. The actual possession commitment will be governed by the registered project timeline, applicable approvals and the terms specified in the final Agreement for Sale."],
+  ["Does Sobha Aurelia offer Vastu-oriented apartment planning?", "The project information describes Sobha Aurelia apartments as incorporating Vastu principles along with practical space planning for contemporary family living. Buyers should verify the specific Vastu features and apartment layouts against the final floor plans and official project documents."],
+  ["Why is Sarjapur a suitable location for working professionals?", "Sarjapur provides access to several important employment and technology destinations across Bangalore. The location connects with the Sarjapur IT corridor, Outer Ring Road, Whitefield and Electronic City, making it relevant for professionals working across different business and technology hubs."],
+  ["What should buyers verify before booking Sobha Aurelia?", "Before booking an apartment, buyers should review the latest RERA information, approved plans, project specifications, apartment area, payment schedule, Agreement for Sale, applicable charges and possession timeline. The final details of the selected apartment, tower and project phase should always be checked against the relevant official documentation, including the Karnataka RERA portal. For more answers, see the Sobha Aurelia FAQ, or contact our team for the latest details."],
 ];
 
 const homeSchema = pageSchema({
@@ -80,8 +83,9 @@ export default function Home() {
     <AmenitiesSection/>
     <GallerySection/>
     <LocationSection/>
-    <WhyInvest/>
+    <MullurSection/>
     <BangaloreSection/>
+    <WhyInvest/>
     <RERAApprovals/>
     <AboutSObhaLimited/>
     <TopSobhaProjects/>

@@ -23,13 +23,13 @@ export default function RERAApprovals() {
               loading="lazy"
             />
         <div className="space-y-6 text-gray-800">
-  <p>The regulatory and legal status of <IntLink href="/"><strong>Sobha Aurelia</strong></IntLink> is an important part of evaluating the proposed residential development. With the project currently associated with a proposed possession timeline of December 2032, prospective buyers should carefully examine the applicable approvals, RERA registration, sanctioned plans and contractual documents before committing to a purchase.</p>
+  <p>The regulatory and legal status of <strong>Sobha Aurelia</strong> is an important part of evaluating the proposed residential development. With the project currently associated with a proposed possession timeline of December 2032, prospective buyers should carefully examine the applicable approvals, RERA registration, sanctioned plans and contractual documents before committing to a purchase.</p>
 
   <p>Since project details may evolve during the launch and approval process, buyers should rely on the latest official documentation applicable to the phase, tower and apartment they intend to purchase.</p>
 
   <h3 className="text-xl font-bold">RERA Registration and Project Compliance</h3>
 
-  <p>Once Sobha Aurelia receives its applicable RERA registration under the <ExtLink href="https://en.wikipedia.org/wiki/Real_Estate_(Regulation_and_Development)_Act,_2016">Real Estate (Regulation and Development) Act, 2016</ExtLink>, buyers should verify the registration details through the official <ExtLink href="https://rera.karnataka.gov.in/"><strong>Karnataka RERA</strong></ExtLink> records.</p>
+  <p>Once Sobha Aurelia receives its applicable RERA registration under the Real Estate (Regulation and Development) Act, 2016, buyers should verify the registration details through the official <ExtLink href="https://rera.karnataka.gov.in/"><strong>Karnataka RERA</strong></ExtLink> records.</p>
 
   <p>The RERA registration is expected to provide important information about the registered developer, project or phase details, sanctioned development information, number of units, applicable approvals and the registered completion timeline.</p>
 
@@ -51,7 +51,7 @@ export default function RERAApprovals() {
     <li>Applicable land-use and development permissions</li>
     <li>Approved building and development applications</li>
     <li>Sanctioned building plans</li>
-    <li>Approved <IntLink href="/floor-plan">floor plans</IntLink> and <IntLink href="/master-plan">master plans</IntLink></li>
+    <li>Approved floor plans and master plans</li>
     <li>Environmental and other statutory clearances, wherever applicable</li>
     <li>Applicable commencement or construction-related approvals</li>
     <li>Agreement for Sale</li>
@@ -82,15 +82,15 @@ export default function RERAApprovals() {
         </tr>
         <tr>
           <td className="border border-gray-300 px-4 py-3">Location</td>
-          <td className="border border-gray-300 px-4 py-3"><IntLink href="/location"><strong>Sarjapur, Bangalore</strong></IntLink></td>
+          <td className="border border-gray-300 px-4 py-3"><strong>Sarjapur, Bangalore</strong></td>
         </tr>
         <tr>
           <td className="border border-gray-300 px-4 py-3">Proposed Development Area</td>
-          <td className="border border-gray-300 px-4 py-3"><IntLink href="/master-plan"><strong>Approximately 25 Acres</strong></IntLink></td>
+          <td className="border border-gray-300 px-4 py-3"><strong>Approximately 25 Acres</strong></td>
         </tr>
         <tr>
           <td className="border border-gray-300 px-4 py-3">Apartment Configurations</td>
-          <td className="border border-gray-300 px-4 py-3"><IntLink href="/floor-plan"><strong>2, 3 &amp; 4 BHK</strong></IntLink></td>
+          <td className="border border-gray-300 px-4 py-3"><strong>2, 3 &amp; 4 BHK</strong></td>
         </tr>
         <tr>
           <td className="border border-gray-300 px-4 py-3">Current Status</td>
@@ -122,7 +122,7 @@ export default function RERAApprovals() {
 
   <h3 className="text-xl font-bold">Pricing and Other Financial Charges</h3>
 
-  <p>Review the complete financial structure rather than considering only the base <IntLink href="/price">apartment price</IntLink>. This may include floor-rise charges, parking-related charges, maintenance deposits, taxes, registration expenses and other applicable costs.</p>
+  <p>Review the complete financial structure rather than considering only the base apartment price. This may include floor-rise charges, parking-related charges, maintenance deposits, taxes, registration expenses and other applicable costs.</p>
 
   <h3 className="text-xl font-bold">Payment Schedule</h3>
 
@@ -144,7 +144,7 @@ export default function RERAApprovals() {
 
   <h3 className="text-xl font-bold">A Practical Approach to Evaluating Sobha Aurelia</h3>
 
-  <p><strong>Sobha Aurelia</strong> is proposed as an <strong>approximately 25-acre</strong> residential development in <ExtLink href="https://en.wikipedia.org/wiki/Sarjapur"><strong>Sarjapur</strong></ExtLink>, offering planned <strong>2, 3 and 4 BHK apartments</strong> with a currently indicated possession timeline of <strong>December 2032</strong>.</p>
+  <p><strong>Sobha Aurelia</strong> is proposed as an <strong>approximately 25-acre</strong> residential development in <strong>Sarjapur</strong>, offering planned <strong>2, 3 and 4 BHK apartments</strong> with a currently indicated possession timeline of <strong>December 2032</strong>.</p>
 
   <p>However, evaluating the project should involve more than reviewing its proposed residential features. Prospective buyers should consider the project's latest regulatory position, applicable approvals, sanctioned plans, title documentation, RERA registration, payment structure and contractual possession commitment.</p>
 

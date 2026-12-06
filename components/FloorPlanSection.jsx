@@ -43,7 +43,7 @@ export default function FloorPlanSection() {
         <div className="w-full h-px bg-gray-200 mb-5" />
         <div className="space-y-6 text-gray-800 mb-6">
   <p>
-    The proposed <IntLink href="/floor-plan"><strong>Sobha Aurelia floor plans</strong></IntLink> are expected to include <strong>2, 3, and 4 BHK apartments</strong> across <strong>around 1,400 homes</strong> in <IntLink href="/location"><strong>Sarjapur, Bangalore</strong></IntLink>, giving prospective buyers different choices based on household size and preferred living space. The layouts are planned around practical room arrangements, comfortable movement between spaces, and a sensible division between shared and private areas.
+    The proposed <IntLink href="/floor-plan"><strong>Sobha Aurelia floor plans</strong></IntLink> are expected to include <IntLink href="/apartments"><strong>2, 3, and 4 BHK apartments</strong></IntLink> across <strong>around 1,400 homes</strong> in <strong>Sarjapur, Bangalore</strong>, giving prospective buyers different choices based on household size and preferred living space. The layouts are planned around practical room arrangements, comfortable movement between spaces, and a sensible division between shared and private areas.
   </p>
 
   <p>
@@ -87,7 +87,7 @@ export default function FloorPlanSection() {
 
   <ol className="list-decimal space-y-2 pl-6">
     <li>2, 3, and 4 BHK apartment choices</li>
-    <li><ExtLink href="https://en.wikipedia.org/wiki/Vastu_shastra">Vastu</ExtLink>-oriented residential planning</li>
+    <li>Vastu-oriented residential planning</li>
     <li>Efficient utilization of the available floor area</li>
     <li>Distinct common and private living zones</li>
     <li>Functional bedroom and room arrangements</li>
@@ -101,7 +101,7 @@ export default function FloorPlanSection() {
   </h2>
 
   <p>
-    The proposed <strong>Sobha Aurelia</strong> layouts are expected to combine <strong>Vastu-oriented planning</strong> with the practical requirements of modern apartment living. The arrangement of different rooms is intended to create a convenient transition between common areas and private spaces while supporting comfortable daily movement.
+    The proposed <strong>Sobha Aurelia</strong> layouts are expected to combine <IntLink href="/vaastu-floor-plans-and-apartment-orientation"><strong>Vastu-oriented planning</strong></IntLink> with the practical requirements of modern apartment living. The arrangement of different rooms is intended to create a convenient transition between common areas and private spaces while supporting comfortable daily movement.
   </p>
 
   <p>
@@ -125,7 +125,7 @@ export default function FloorPlanSection() {
   </p>
 
   <p>
-    This configuration may be suitable for couples, smaller families, or buyers who prefer a manageable home with essential spaces arranged efficiently. The 2 BHK is expected to start from <IntLink href="/price"><strong>₹1.2 Cr*</strong></IntLink>.
+    This configuration may be suitable for couples, smaller families, or buyers who prefer a manageable home with essential spaces arranged efficiently. The 2 BHK is expected to start from <strong>₹1.2 Cr*</strong>.
   </p>
 
   <h3 className="text-xl font-bold">

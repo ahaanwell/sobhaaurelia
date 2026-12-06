@@ -7,7 +7,7 @@ const topProjects = [
     area: "Hoskote, East Bangalore",
     intro: (
       <>
-        Positioned opposite the Hoskote Toll Plaza near <ExtLink href="https://en.wikipedia.org/wiki/Hoskote">Hoskote</ExtLink>, <strong>Sobha One World</strong> is by far the largest project on this list, with a land parcel of <strong>350 acres</strong> in East Bangalore. The themed township brings together <strong>3,484 Vaastu-compliant homes</strong> in 1 to 4 BHK formats, and entry prices begin at <strong>₹1.09 Cr</strong>.
+        Positioned opposite the Hoskote Toll Plaza near Hoskote, <strong>Sobha One World</strong> is by far the largest project on this list, with a land parcel of <strong>350 acres</strong> in East Bangalore. The themed township brings together <strong>3,484 Vaastu-compliant homes</strong> in 1 to 4 BHK formats, and entry prices begin at <strong>₹1.09 Cr</strong>.
       </>
     ),
     facts: [
@@ -25,7 +25,7 @@ const topProjects = [
     area: "Whitefield",
     intro: (
       <>
-        Buyers who prefer a smaller, low-density community often shortlist <strong>Sobha Liora</strong> at Immadihalli, <ExtLink href="https://en.wikipedia.org/wiki/Whitefield,_Bangalore">Whitefield</ExtLink>. Roughly <strong>420 homes</strong> in 3, 3.5 and 4 BHK layouts are planned on a <strong>7-acre</strong> site, and close to <strong>80% of the land stays open</strong>.
+        Buyers who prefer a smaller, low-density community often shortlist <strong>Sobha Liora</strong> at Immadihalli, Whitefield. Roughly <strong>420 homes</strong> in 3, 3.5 and 4 BHK layouts are planned on a <strong>7-acre</strong> site, and close to <strong>80% of the land stays open</strong>.
       </>
     ),
     facts: [
@@ -61,7 +61,7 @@ const topProjects = [
     area: "Panathur Road, Marathahalli-ORR",
     intro: (
       <>
-        Designed around a Greek architectural theme, <strong>Sobha Neopolis</strong> is located on Panathur Road, close to the <ExtLink href="https://en.wikipedia.org/wiki/Marathahalli">Marathahalli</ExtLink>–Outer Ring Road corridor. Its <strong>25.86-acre</strong> site holds <strong>19 towers with 1,875 apartments</strong>, and with handover set for <strong>December 2027</strong>, it has the earliest stated possession of the five.
+        Designed around a Greek architectural theme, <strong>Sobha Neopolis</strong> is located on Panathur Road, close to the Marathahalli–Outer Ring Road corridor. Its <strong>25.86-acre</strong> site holds <strong>19 towers with 1,875 apartments</strong>, and with handover set for <strong>December 2027</strong>, it has the earliest stated possession of the five.
       </>
     ),
     facts: [
@@ -80,7 +80,7 @@ const topProjects = [
     area: "Electronic City, Hosur Road",
     intro: (
       <>
-        On Main Hosur Road in the Attibele Industrial Area, a short drive from <ExtLink href="https://en.wikipedia.org/wiki/Electronic_City">Electronic City</ExtLink>, <strong>Sobha Madison Heights</strong> is a <strong>33-acre</strong> township with <strong>1,120 homes</strong> in 42-storey towers. At <strong>₹70 Lakhs</strong>, it has the lowest starting price in this comparison.
+        On Main Hosur Road in the Attibele Industrial Area, a short drive from Electronic City, <strong>Sobha Madison Heights</strong> is a <strong>33-acre</strong> township with <strong>1,120 homes</strong> in 42-storey towers. At <strong>₹70 Lakhs</strong>, it has the lowest starting price in this comparison.
       </>
     ),
     facts: [
@@ -209,7 +209,7 @@ export default function TopSobhaProjects() {
         <div className="w-full h-px bg-gray-200 mb-5" />
 
         <p className="text-gray-800">
-          If you are considering <strong>Sobha Aurelia</strong> in <IntLink href="/location"><strong>Sarjapur</strong></IntLink>, it helps to see what else <ExtLink href="https://www.sobha.com/"><strong>Sobha Limited</strong></ExtLink> is building in <ExtLink href="https://en.wikipedia.org/wiki/Bangalore"><strong>Bangalore</strong></ExtLink>. The five <strong>Sobha projects in Bangalore</strong> below cover East, North and South Bangalore, and range from compact gated communities to large townships.
+          If you are considering <strong>Sobha Aurelia</strong> in <strong>Sarjapur</strong>, it helps to see what else <ExtLink href="https://www.sobha.com/"><strong>Sobha Limited</strong></ExtLink> is building in <strong>Bangalore</strong>. The five <strong>Sobha projects in Bangalore</strong> below cover East, North and South Bangalore, and range from compact gated communities to large townships.
         </p>
 
         <h3 className="mt-8 text-xl font-semibold text-gray-800">

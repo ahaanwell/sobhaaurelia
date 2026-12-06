@@ -1,8 +1,6 @@
 /* eslint-disable react/no-unescaped-entities */
 import { IntLink, ExtLink } from "./SeoLinks";
 
-const WIKI = "https://en.wikipedia.org/wiki/";
-
 export default function AboutSObhaLimited() {
   return (
     <section
@@ -26,11 +24,11 @@ export default function AboutSObhaLimited() {
             />
         <div className="space-y-6 text-gray-800">
   <p>
-    <ExtLink href={`${WIKI}Sobha_(company)`}><strong>SOBHA Limited</strong></ExtLink> is an Indian real estate development company known for its residential and commercial developments across several cities in India. The company has built its business around an emphasis on design, construction quality, project execution and customer-focused development.
+    <strong>SOBHA Limited</strong> is an Indian real estate development company known for its residential and commercial developments across several cities in India. The company has built its business around an emphasis on design, construction quality, project execution and customer-focused development.
   </p>
 
   <p>
-    Founded in <strong>1995</strong> by <ExtLink href={`${WIKI}P._N._C._Menon`}><strong>PNC Menon</strong></ExtLink>, the company grew from its roots in interiors and contracting into residential and commercial real estate across India. Over the years, SOBHA has developed projects across multiple Indian markets, with <ExtLink href={`${WIKI}Bangalore`}><strong>Bangalore</strong></ExtLink> remaining one of its most important residential markets.
+    Founded in <strong>1995</strong> by <strong>PNC Menon</strong>, the company grew from its roots in interiors and contracting into residential and commercial real estate across India. Over the years, SOBHA has developed projects across multiple Indian markets, with <strong>Bangalore</strong> remaining one of its most important residential markets.
   </p>
 
   <h3 className="text-xl font-bold">SOBHA Limited's Residential Development Experience</h3>
@@ -54,7 +52,7 @@ export default function AboutSObhaLimited() {
   </p>
 
   <p>
-    <IntLink href="/"><strong>Sobha Aurelia</strong></IntLink> is proposed in <ExtLink href={`${WIKI}Sarjapur`}><strong>Sarjapur</strong></ExtLink>, one of <strong>Southeast Bangalore's</strong> prominent residential and employment-linked corridors.
+    <strong>Sobha Aurelia</strong> is proposed in <strong>Sarjapur</strong>, one of <strong>Southeast Bangalore's</strong> prominent residential and employment-linked corridors.
   </p>
 
   <h3 className="text-xl font-bold">Focus on Quality and Construction</h3>
@@ -70,7 +68,7 @@ export default function AboutSObhaLimited() {
   <h3 className="text-xl font-bold">Residential Communities and Lifestyle Planning</h3>
 
   <p>
-    SOBHA's residential developments are generally planned as communities rather than simply as individual apartment buildings. Depending on the project, community planning can include landscaped areas, recreational facilities, internal roads, open spaces and shared <IntLink href="/amenities">amenities</IntLink>.
+    SOBHA's residential developments are generally planned as communities rather than simply as individual apartment buildings. Depending on the project, community planning can include landscaped areas, recreational facilities, internal roads, open spaces and shared amenities.
   </p>
 
   <p>
@@ -90,7 +88,7 @@ export default function AboutSObhaLimited() {
   <h3 className="text-xl font-bold">SOBHA Aurelia and the Developer</h3>
 
   <p>
-    <strong>Sobha Aurelia</strong> is proposed as a premium residential development in <IntLink href="/location"><strong>Sarjapur, Bangalore</strong></IntLink>, with <IntLink href="/master-plan"><strong>approximately 25 acres</strong></IntLink> of planned development and <IntLink href="/floor-plan"><strong>2, 3 and 4 BHK apartment</strong></IntLink> configurations.
+    <strong>Sobha Aurelia</strong> is proposed as a premium residential development in <strong>Sarjapur, Bangalore</strong>, with approximately 25 acres of planned development and 2, 3 and 4 BHK apartment configurations.
   </p>
 
   <p>
@@ -104,7 +102,7 @@ export default function AboutSObhaLimited() {
   </p>
 
   <p>
-    For Sobha Aurelia, prospective buyers should consider the developer's overall experience alongside project-specific factors such as location, apartment configuration, <IntLink href="/price">pricing</IntLink>, approvals, construction progress, specifications, amenities and the registered possession timeline.
+    For Sobha Aurelia, prospective buyers should consider the developer's overall experience alongside project-specific factors such as location, apartment configuration, pricing, approvals, construction progress, specifications, amenities and the registered possession timeline.
   </p>
 
   <h3 className="text-xl font-bold">SOBHA Limited – Key Facts</h3>
@@ -144,7 +142,7 @@ export default function AboutSObhaLimited() {
         </tr>
         <tr>
           <td className="border border-gray-300 px-4 py-3">Sobha Aurelia Location</td>
-          <td className="border border-gray-300 px-4 py-3"><IntLink href="/location"><strong>Sarjapur, Bangalore</strong></IntLink></td>
+          <td className="border border-gray-300 px-4 py-3"><strong>Sarjapur, Bangalore</strong></td>
         </tr>
         <tr>
           <td className="border border-gray-300 px-4 py-3">Sobha Aurelia Status</td>

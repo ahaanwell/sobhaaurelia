@@ -21,7 +21,7 @@ function LocationPage() {
   </p>
 
   <p>
-    With <strong>around 1,400 residential units</strong> tentatively proposed and possession currently indicated for <strong>December 2032</strong>, Sobha Aurelia is planned as a large residential development for different household requirements. Evaluating the location involves more than looking at the project address. Buyers should also consider connectivity, access to workplaces and essential services, present-day convenience, and the area's potential for future residential growth.
+    With <strong>around 1,400 residential units</strong> tentatively proposed and possession currently indicated for <strong>December 2032</strong>, Sobha Aurelia is planned as a large residential development for different household requirements. Evaluating the location involves more than looking at the project address. Buyers should also consider <IntLink href="/connectivity">connectivity</IntLink>, access to workplaces and essential services, present-day convenience, and the area's potential for future residential growth.
   </p>
 
   <h2 className="text-2xl font-bold">Sobha Aurelia Location Overview</h2>
@@ -32,7 +32,7 @@ function LocationPage() {
               loading="lazy"
             />
   <p>
-    Sobha Aurelia is proposed in <strong>Sarjapur, Bangalore</strong>, placing the development within an established residential and employment-influenced part of Southeast Bangalore. The approximately 25-acre project site is planned for a residential community with multiple apartment configurations.
+    Sobha Aurelia is proposed in <IntLink href="/sarjapur"><strong>Sarjapur, Bangalore</strong></IntLink>, placing the development within an established residential and employment-influenced part of Southeast Bangalore. The approximately 25-acre project site is planned for a residential community with multiple apartment configurations.
   </p>
 
   <p>
@@ -54,7 +54,7 @@ function LocationPage() {
   </p>
 
   <p>
-    Travel distance alone should not be treated as the only measure of connectivity. Actual journey times can vary depending on traffic conditions, route selection, road improvements, and the time of day. Buyers should therefore check their regular routes before making a property decision.
+    Travel distance alone should not be treated as the only measure of connectivity. Actual journey times can vary depending on traffic conditions, route selection, road improvements, and the time of day. Buyers should therefore check the <IntLink href="/direction-map">directions and regular routes</IntLink> before making a property decision.
   </p>
 
   <h3 className="text-xl font-bold">Apartment Options for Different Household Needs</h3>

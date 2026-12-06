@@ -5,9 +5,9 @@ import PageHero from "@/components/PageHero";
 import { ExtLink, IntLink } from "@/components/SeoLinks";
 
 const priceData = [
-  { type: "2 BHK",        size: "On Request",    price: "₹ 1.2 Cr* onwards" },
-  { type: "3 BHK",        size: "On Request",  price: "On Request" },
-  { type: "4 BHK",  size: "On Request",  price: "On Request" },
+  { type: "2 BHK", size: "1,200–1,300 sq. ft.", price: "₹1.2 Cr* onwards" },
+  { type: "3 BHK", size: "1,600–1,900 sq. ft.", price: "₹1.6 Cr* onwards" },
+  { type: "4 BHK", size: "2,100–2,680 sq. ft.", price: "₹2.1 Cr* onwards" },
 ];
 
 function PricePage() {
@@ -28,11 +28,11 @@ function PricePage() {
   </p>
 
   <p>
-    <strong>Approximately 1,400 residential units</strong> are tentatively proposed, with possession currently indicated for <strong>December 2032</strong>. However, the official apartment-wise price list, approved unit sizes, booking amount, and detailed payment schedule have not been provided in the available project information.
+    <strong>Approximately 1,400 residential units</strong> are tentatively proposed, with possession currently indicated for <strong>December 2032</strong>. The apartment sizes and starting prices shown here are indicative; the developer's official apartment-wise price list, approved plans, <IntLink href="/how-much-is-the-booking-amount">booking amount</IntLink>, and detailed payment schedule are still to be confirmed.
   </p>
 
   <p>
-    Buyers should therefore refer to the latest official cost sheet before estimating the complete purchase cost or comparing different apartment configurations. The final payable amount may also include applicable taxes, registration expenses, maintenance deposits, and other project-specific charges.
+    Buyers should therefore refer to the latest official <IntLink href="/cost-sheet">cost sheet</IntLink> before estimating the complete purchase cost or comparing different apartment configurations. The final payable amount may also include applicable taxes, registration expenses, maintenance deposits, and other project-specific charges.
   </p>
 
   <h2 className="text-2xl font-bold">Sobha Aurelia Price Overview</h2>
@@ -77,7 +77,7 @@ function PricePage() {
 
         </div>
   <p>
-    The price of an apartment can vary according to several factors, including its configuration, approved area, floor level, orientation, location within the development, and applicable project charges.
+    The price of an apartment can vary according to several factors, including its configuration, approved area, <IntLink href="/which-floor-is-best-for-buying-an-apartment">floor level</IntLink>, orientation, location within the development, and applicable project charges.
   </p>
 
   <p>
@@ -146,7 +146,7 @@ function PricePage() {
   </p>
 
   <p>
-    The final price of a 2 BHK unit will depend on the specific apartment selected and the pricing structure released by the developer. Buyers should compare the carpet area with the super built-up area to understand how much usable space the apartment provides.
+    The final price of a 2 BHK unit will depend on the specific apartment selected and the pricing structure released by the developer. Buyers should compare the <IntLink href="/carpet-area-vs-super-built-up-area">carpet area with the super built-up area</IntLink> to understand how much usable space the apartment provides.
   </p>
 
   <p>
@@ -208,7 +208,7 @@ function PricePage() {
   <h3 className="text-xl font-bold">Taxes and Registration Expenses</h3>
 
   <p>
-    Government taxes such as <ExtLink href="https://cbic-gst.gov.in/">GST</ExtLink>, <ExtLink href="https://igr.karnataka.gov.in/">stamp duty and registration charges</ExtLink>, and other statutory expenses should be considered separately unless they are specifically included in the official quotation.
+    Government taxes such as <ExtLink href="https://cbic-gst.gov.in/">GST</ExtLink>, <ExtLink href="https://igr.karnataka.gov.in/">stamp duty and registration charges</ExtLink>, and other <IntLink href="/gst-stamp-duty-and-registration-charges">statutory expenses</IntLink> should be considered separately unless they are specifically included in the official quotation.
   </p>
 
   <h2 className="text-2xl font-bold">Sobha Aurelia Payment Plan and Booking Process</h2>

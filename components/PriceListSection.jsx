@@ -3,9 +3,9 @@ import { IntLink, ExtLink } from "./SeoLinks";
 import DownloadCostSheetActions from "./DownloadCostSheetActions";
 
 const priceData = [
-  { type: "2 BHK",        size: "On Request",    price: "₹ 1.2 Cr* onwards" },
-  { type: "3 BHK",        size: "On Request",  price: "On Request" },
-  { type: "4 BHK",  size: "On Request",  price: "On Request" },
+  { type: "2 BHK",        size: "1,200–1,300 sq.ft.",    price: "₹1.2 Cr* onwards" },
+  { type: "3 BHK",        size: "1,600–1,900 sq.ft.",  price: "₹1.6 Cr* onwards" },
+  { type: "4 BHK",  size: "2,100–2,680 sq. ft.",  price: "₹2.1 Cr* onwards" },
 ];
 
 export default function PriceListSection() {
@@ -28,7 +28,7 @@ export default function PriceListSection() {
 
         <div className="space-y-6 text-gray-800 mb-6">
   <p>
-    The current information available for <IntLink href="/price"><strong>Sobha Aurelia</strong></IntLink> in <ExtLink href="https://en.wikipedia.org/wiki/Sarjapur"><strong>Sarjapur</strong></ExtLink> does not include an officially announced apartment price. As a result, the pricing for the proposed <IntLink href="/floor-plan"><strong>2, 3, and 4 BHK homes</strong></IntLink> should be treated as <strong>Price on Request</strong> until the developer releases an official price list or cost sheet.
+    The current information available for <strong>Sobha Aurelia</strong> in <strong>Sarjapur</strong> does not include an officially announced apartment price. As a result, the pricing for the proposed <strong>2, 3, and 4 BHK homes</strong> should be treated as <IntLink href="/what-is-the-starting-price-of-sobha-aurelia-apartments">Price on Request</IntLink> until the developer releases an official price list or <IntLink href="/cost-sheet">cost sheet</IntLink>.
   </p>
 
   <p>
@@ -79,7 +79,7 @@ export default function PriceListSection() {
         <div className="mt-6 space-y-6">
           <div className="space-y-6 text-gray-800">
   <p>
-    A detailed cost structure is expected to become available when <strong>Sobha Aurelia</strong> enters its formal sales phase. The final cost sheet may include the apartment's base price along with applicable floor-rise charges, parking costs, maintenance-related deposits, statutory charges, taxes, registration expenses, and other fees, depending on the final terms.
+    A detailed cost structure is expected to become available when <strong>Sobha Aurelia</strong> enters its formal sales phase. The final cost sheet may include the apartment's base price along with applicable <IntLink href="/what-are-floor-rise-and-preferential-location-charges">floor-rise charges</IntLink>, parking costs, maintenance-related deposits, statutory charges, taxes, registration expenses, and other fees, depending on the final terms.
   </p>
 
   <h3 className="text-2xl font-bold">
@@ -87,11 +87,11 @@ export default function PriceListSection() {
   </h3>
 
   <p>
-    The price of a home is generally influenced by more than its bedroom count. Two apartments with the same BHK configuration may have different prices because of variations in their size, location within the tower, floor level, orientation, or other specifications.
+    The price of a home is generally influenced by more than its bedroom count. Two apartments with the same BHK configuration may have different prices because of variations in their size, location within the tower, <IntLink href="/which-floor-is-best-for-buying-an-apartment">floor level</IntLink>, orientation, or other specifications.
   </p>
 
   <p>
-    For instance, a larger 2 BHK apartment may have a higher price than a smaller 2 BHK unit. Similarly, two 3 BHK homes could have different prices if one offers a larger balcony, additional utility space, a different orientation, or a more preferred location within the development.
+    For instance, a larger 2 BHK apartment may have a higher price than a smaller 2 BHK unit. Similarly, two 3 BHK homes could have different prices if one offers a larger balcony, additional utility space, a different orientation, or a more preferred location within the development. Buyers can also compare the potential premium for a <IntLink href="/is-a-higher-floor-apartment-worth-the-extra-cost">higher-floor apartment</IntLink>.
   </p>
 
   <p>
@@ -99,14 +99,14 @@ export default function PriceListSection() {
   </p>
 
   <p>
-    Parking arrangements can also contribute to the overall purchase cost. Depending on the final sales structure, buyers may need to account for maintenance deposits, infrastructure or clubhouse-related charges, registration costs, taxes, and other statutory or applicable fees.
+    Parking arrangements can also contribute to the overall purchase cost. Depending on the final sales structure, buyers may need to account for <IntLink href="/maintenance-charges-monthly-and-annual-cost">maintenance deposits</IntLink>, infrastructure or clubhouse-related charges, registration costs, taxes, and other statutory or applicable fees.
   </p>
 
   <p>
-    For this reason, prospective buyers should evaluate the <strong>complete Sobha Aurelia cost sheet</strong> rather than considering only the quoted base price of an apartment.
+    For this reason, prospective buyers should evaluate the <IntLink href="/what-is-the-difference-between-base-price-and-all-inclusive-apartment-cost"><strong>complete Sobha Aurelia cost sheet</strong></IntLink> rather than considering only the quoted base price of an apartment.
   </p>
 
-  <h3 className="text-2xl font-bold">
+  <h3 className="text-xl font-bold">
     2 BHK Apartments at Sobha Aurelia
   </h3>
 
@@ -119,10 +119,10 @@ export default function PriceListSection() {
   </p>
 
   <p>
-    When comparing these homes, it is also important to review the <strong>carpet area and saleable area</strong> rather than relying only on the overall advertised size.
+    When comparing these homes, it is also important to understand the difference between <IntLink href="/carpet-area-vs-super-built-up-area"><strong>carpet area and saleable area</strong></IntLink> rather than relying only on the overall advertised size.
   </p>
 
-  <h3 className="text-2xl font-bold">
+  <h3 className="text-xl font-bold">
     3 BHK Apartments at Sobha Aurelia
   </h3>
 
@@ -134,7 +134,7 @@ export default function PriceListSection() {
     The final floor plans will provide greater clarity about how efficiently the available space is arranged. Buyers should check details such as bedroom dimensions, attached bathrooms, utility areas, balcony sizes, and the relationship between the living and dining spaces once the official plans are published.
   </p>
 
-  <h3 className="text-2xl font-bold">
+  <h3 className="text-xl font-bold">
     4 BHK Apartments at Sobha Aurelia
   </h3>
 
@@ -147,10 +147,10 @@ export default function PriceListSection() {
   </p>
 
   <p>
-    Until an official price list is released, the <strong>Sobha Aurelia apartment prices should be described as "Price on Request."</strong> Unverified pricing should not be presented as the confirmed project rate.
+    The prices shown above are indicative estimates, not confirmed project rates. Verify the latest official price list and cost sheet with the developer before making a purchase decision.
   </p>
 
-  <h3 className="text-2xl font-bold">
+  <h3 className="text-xl font-bold">
     Which Sobha Aurelia Configuration May Suit You?
   </h3>
 
@@ -176,21 +176,21 @@ export default function PriceListSection() {
       <tbody>
         <tr>
           <td className="border border-gray-300 px-4 py-3">2 BHK</td>
-          <td className="border border-gray-300 px-4 py-3">To Be Announced</td>
+          <td className="border border-gray-300 px-4 py-3">1,200–1,300 sq. ft.</td>
           <td className="border border-gray-300 px-4 py-3">
             Couples and smaller families seeking a practical residence
           </td>
         </tr>
         <tr>
           <td className="border border-gray-300 px-4 py-3">3 BHK</td>
-          <td className="border border-gray-300 px-4 py-3">To Be Announced</td>
+          <td className="border border-gray-300 px-4 py-3">1,600–1,900 sq. ft.</td>
           <td className="border border-gray-300 px-4 py-3">
             Families requiring additional bedrooms and flexible living space
           </td>
         </tr>
         <tr>
           <td className="border border-gray-300 px-4 py-3">4 BHK</td>
-          <td className="border border-gray-300 px-4 py-3">To Be Announced</td>
+          <td className="border border-gray-300 px-4 py-3">2,100–2,680 sq. ft.</td>
           <td className="border border-gray-300 px-4 py-3">
             Larger families seeking expansive premium residences
           </td>
@@ -220,7 +220,7 @@ export default function PriceListSection() {
     The payment schedule will also be confirmed by the developer. Depending on the project's launch timeline and construction progress, the final payment structure may be organized around booking, agreement milestones, and construction-linked installments.
   </p>
 
-  <h3 className="text-2xl font-bold">
+  <h3 className="text-xl font-bold">
     Charges Expected in the Cost Sheet
   </h3>
 
@@ -231,9 +231,9 @@ export default function PriceListSection() {
   <ul className="list-disc space-y-2 pl-6">
     <li>Basic apartment price</li>
     <li>Floor-rise or floor-preference charges</li>
-    <li>Parking-related charges</li>
-    <li>Applicable <ExtLink href="https://cbic-gst.gov.in/">GST</ExtLink></li>
-    <li>Maintenance deposits or corpus fund</li>
+    <li><IntLink href="/are-car-parking-charges-included-in-apartment-prices">Parking-related charges</IntLink></li>
+    <li>Applicable <IntLink href="/gst-stamp-duty-and-registration-charges">GST and statutory charges</IntLink></li>
+    <li><IntLink href="/corpus-fund-sinking-fund-and-advance-maintenance">Maintenance deposits or corpus fund</IntLink></li>
     <li><ExtLink href="https://igr.karnataka.gov.in/">Stamp duty and registration</ExtLink> expenses</li>
     <li>Infrastructure or other project-related charges</li>
     <li>Other applicable statutory or administrative fees</li>
@@ -260,7 +260,7 @@ export default function PriceListSection() {
   </h3>
 
   <p>
-    Any introductory offers, launch-period incentives, discounts, or early-booking benefits for Sobha Aurelia will depend on the terms officially announced by the developer.
+    Any introductory <IntLink href="/offers">offers</IntLink>, launch-period incentives, discounts, or early-booking benefits for Sobha Aurelia will depend on the terms officially announced by the developer.
   </p>
 
   <p>
@@ -268,7 +268,7 @@ export default function PriceListSection() {
   </p>
 
   <p>
-    Once the official cost sheet and payment plan are released, buyers will have a clearer understanding of the <strong>total acquisition cost, installment schedule, applicable charges, and available offers</strong> for Sobha Aurelia. To plan your monthly outgo, try the EMI calculator below, and <IntLink href="/contact">contact our team</IntLink> for the latest cost sheet.
+    Once the official cost sheet and payment plan are released, buyers will have a clearer understanding of the <IntLink href="/what-are-the-hidden-charges-when-buying-a-flat"><strong>total acquisition cost</strong></IntLink>, installment schedule, applicable charges, and available offers for Sobha Aurelia. To plan your monthly outgo, try the EMI calculator below, and <IntLink href="/contact">contact our team</IntLink> for the latest cost sheet.
   </p>
 </div>
         </div>

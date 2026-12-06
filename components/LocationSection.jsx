@@ -2,8 +2,6 @@
 import { IntLink, ExtLink } from "./SeoLinks";
 import Link from "next/link";
 
-const WIKI = "https://en.wikipedia.org/wiki/";
-
 const MAP_EMBED_URL =
   "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d124474.70438536095!2d77.788921!3d12.853963!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae72e11fe62b7f%3A0x90fb58b42c41430f!2sSarjapura%2C%20Bengaluru%2C%20Karnataka%20562125!5e0!3m2!1sen!2sin!4v1790876519496!5m2!1sen!2sin";
 
@@ -26,11 +24,11 @@ export default function LocationSection() {
 
         <div className="space-y-6 text-gray-800 mb-6">
   <p>
-    <IntLink href="/"><strong>Sobha Aurelia</strong></IntLink> by <ExtLink href="https://www.sobha.com/"><strong>Sobha Limited</strong></ExtLink> is proposed in <ExtLink href={`${WIKI}Sarjapur`}><strong>Sarjapur</strong></ExtLink>, <ExtLink href={`${WIKI}Bangalore`}><strong>Bangalore</strong></ExtLink>, an established residential corridor in <strong>Southeast Bangalore</strong> with access to employment districts, educational institutions, healthcare facilities, retail destinations, and major transportation routes. The project is planned on <IntLink href="/master-plan"><strong>approximately 25 acres</strong></IntLink>, and the locality has developed into a significant residential market due to its connection with several important parts of the city.
+    <strong>Sobha Aurelia</strong> by <ExtLink href="https://www.sobha.com/"><strong>Sobha Limited</strong></ExtLink> is proposed in <strong>Sarjapur, Bangalore</strong>, an established residential corridor in <strong>Southeast Bangalore</strong> with access to employment districts, educational institutions, healthcare facilities, retail destinations, and major transportation routes. The project is planned on approximately 25 acres, and the locality has developed into a significant residential market due to its connection with several important parts of the city.
   </p>
 
   <p>
-    Sarjapur is particularly relevant for professionals working around the <ExtLink href={`${WIKI}Outer_Ring_Road,_Bangalore`}><strong>Outer Ring Road</strong></ExtLink>, <ExtLink href={`${WIKI}Whitefield,_Bangalore`}><strong>Whitefield</strong></ExtLink>, <ExtLink href={`${WIKI}Electronic_City`}><strong>Electronic City</strong></ExtLink>, and the wider Sarjapur technology corridor. Existing road connections provide access toward East and South Bangalore, while the surrounding area continues to develop its residential and social infrastructure.
+    Sarjapur is particularly relevant for professionals working around the <strong>Outer Ring Road, Whitefield, Electronic City</strong>, and the wider Sarjapur technology corridor. Existing road connections provide access toward East and South Bangalore, while the surrounding area continues to develop its residential and social infrastructure.
   </p>
 </div>
         
@@ -68,28 +66,28 @@ export default function LocationSection() {
       <strong>Sarjapur Road:</strong> The project is planned within the Sarjapur residential corridor, providing access to the area's major road network.
     </li>
     <li>
-      <strong><ExtLink href={`${WIKI}Carmelaram`}>Carmelaram</ExtLink> Railway Station:</strong> Approximately <strong>8–10 km</strong> from the broader Sarjapur Road belt.
+      <strong>Carmelaram Railway Station:</strong> Approximately <strong>8–10 km</strong> from the broader Sarjapur Road belt.
     </li>
     <li>
-      <strong>Proposed Sarjapur Metro Connectivity:</strong> Future <ExtLink href={`${WIKI}Namma_Metro`}>Namma Metro</ExtLink> infrastructure may provide an additional public transport option for the locality.
+      <strong>Proposed Sarjapur Metro Connectivity:</strong> Future Namma Metro infrastructure may provide an additional public transport option for the locality.
     </li>
     <li>
-      <strong>Proposed <ExtLink href={`${WIKI}Dommasandra`}>Dommasandra</ExtLink> Metro Connectivity:</strong> The proposed metro alignment around Dommasandra may be approximately <strong>3–7 km</strong> from different parts of the Sarjapur corridor.
+      <strong>Proposed Dommasandra Metro Connectivity:</strong> The proposed metro alignment around Dommasandra may be approximately <strong>3–7 km</strong> from different parts of the Sarjapur corridor.
     </li>
     <li>
-      <strong><ExtLink href={`${WIKI}Outer_Ring_Road,_Bangalore`}>Outer Ring Road</ExtLink>:</strong> Around <strong>13–15 km</strong> from deeper parts of the Sarjapur belt, providing access toward <ExtLink href={`${WIKI}Bellandur`}>Bellandur</ExtLink>, <ExtLink href={`${WIKI}Marathahalli`}>Marathahalli</ExtLink>, and major technology parks.
+      <strong>Outer Ring Road:</strong> Around <strong>13–15 km</strong> from deeper parts of the Sarjapur belt, providing access toward Bellandur, Marathahalli, and major technology parks.
     </li>
     <li>
-      <strong><ExtLink href={`${WIKI}Wipro`}>Wipro</ExtLink> SEZ:</strong> Approximately <strong>7–10 km</strong> from various residential pockets of Sarjapur.
+      <strong>Wipro SEZ:</strong> Approximately <strong>7–10 km</strong> from various residential pockets of Sarjapur.
     </li>
     <li>
       <strong>RGA Tech Park:</strong> Around <strong>8–10 km</strong> from the broader Sarjapur Road corridor.
     </li>
     <li>
-      <strong><ExtLink href={`${WIKI}Electronic_City`}>Electronic City</ExtLink>:</strong> Approximately <strong>18–22 km</strong>, depending on the route and starting point.
+      <strong>Electronic City:</strong> Approximately <strong>18–22 km</strong>, depending on the route and starting point.
     </li>
     <li>
-      <strong><ExtLink href={`${WIKI}Whitefield,_Bangalore`}>Whitefield</ExtLink>:</strong> Around <strong>15–20 km</strong> through the connecting road network.
+      <strong>Whitefield:</strong> Around <strong>15–20 km</strong> through the connecting road network.
     </li>
     <li>
       <strong><ExtLink href="https://www.bengaluruairport.com/">Kempegowda International Airport</ExtLink>:</strong> Approximately <strong>45–50 km</strong> by road, depending on the selected route.
@@ -185,11 +183,11 @@ export default function LocationSection() {
   </h3>
 
   <p>
-    Road access is one of the important aspects of the Sarjapur location. Sarjapur Main Road acts as a major route through the locality and connects residential neighbourhoods with the Outer Ring Road and other important corridors.
+    <IntLink href="/connectivity">Road access</IntLink> is one of the important aspects of the Sarjapur location. Sarjapur Main Road acts as a major route through the locality and connects residential neighbourhoods with the Outer Ring Road and other important corridors.
   </p>
 
   <p>
-    The surrounding road network provides connections toward Dommasandra, <ExtLink href={`${WIKI}Varthur`}>Varthur</ExtLink>, Carmelaram, Bellandur, Whitefield, and Electronic City. <ExtLink href={`${WIKI}National_Highway_44_(India)`}><strong>NH 44</strong></ExtLink> and <ExtLink href={`${WIKI}Hosur_Road`}><strong>Hosur Road</strong></ExtLink> provide access toward South Bangalore, while the Outer Ring Road connects the area with several major employment zones.
+    The surrounding road network provides connections toward Dommasandra, Varthur, Carmelaram, Bellandur, Whitefield, and Electronic City. <strong>NH 44</strong> and <strong>Hosur Road</strong> provide access toward South Bangalore, while the Outer Ring Road connects the area with several major employment zones.
   </p>
 
   <p>
@@ -282,13 +280,13 @@ export default function LocationSection() {
   <p>Schools accessible from different parts of the Sarjapur belt include:</p>
 
   <ul className="list-disc space-y-2 pl-6">
-    <li><ExtLink href={`${WIKI}Indus_International_School,_Bangalore`}>Indus International School</ExtLink></li>
-    <li><ExtLink href={`${WIKI}Oakridge_International_School`}>Oakridge International School</ExtLink></li>
-    <li><ExtLink href={`${WIKI}The_International_School_Bangalore`}>The International School Bangalore</ExtLink></li>
-    <li><ExtLink href={`${WIKI}Greenwood_High_International_School`}>Greenwood High International School</ExtLink></li>
+    <li>Indus International School</li>
+    <li>Oakridge International School</li>
+    <li>The International School Bangalore</li>
+    <li>Greenwood High International School</li>
     <li>Silver Oaks International School</li>
-    <li><ExtLink href={`${WIKI}Inventure_Academy`}>Inventure Academy</ExtLink></li>
-    <li><ExtLink href={`${WIKI}Global_Indian_International_School`}>Global Indian International School</ExtLink></li>
+    <li>Inventure Academy</li>
+    <li>Global Indian International School</li>
     <li>New Oxford High School</li>
   </ul>
 
@@ -298,7 +296,7 @@ export default function LocationSection() {
 
   <p>Healthcare is another part of Sarjapur's expanding social infrastructure. Residents in the broader corridor can access hospitals and medical facilities around Sarjapur Road, Dommasandra, and the Outer Ring Road.</p>
 
-  <p>Healthcare options in the surrounding area include Spandana Hospital, <ExtLink href={`${WIKI}Manipal_Hospitals`}>Manipal Hospitals</ExtLink>, Motherhood Hospital, <ExtLink href={`${WIKI}Apollo_Hospitals`}>Apollo</ExtLink> facilities, and Sakra World Hospital, depending on the exact location and route.</p>
+  <p>Healthcare options in the surrounding area include Spandana Hospital, Manipal Hospitals, Motherhood Hospital, Apollo facilities, and Sakra World Hospital, depending on the exact location and route.</p>
 
   <p>In addition to larger hospitals, the surrounding residential neighbourhoods have local clinics, pharmacies, diagnostic centres, and other healthcare providers for routine medical requirements.</p>
 
@@ -314,7 +312,7 @@ export default function LocationSection() {
     <li>Market Square Mall</li>
     <li>Nexus Whitefield</li>
     <li>Brookfield retail zone</li>
-    <li><ExtLink href={`${WIKI}Phoenix_Marketcity_(Bangalore)`}>Phoenix Marketcity</ExtLink></li>
+    <li>Phoenix Marketcity</li>
     <li>Restaurants and cafés along Sarjapur Road</li>
   </ul>
 
@@ -322,19 +320,19 @@ export default function LocationSection() {
 
   <h3 className="text-xl font-bold">Connectivity to Whitefield</h3>
 
-  <p><ExtLink href={`${WIKI}Whitefield,_Bangalore`}><strong>Whitefield</strong></ExtLink> is one of Bangalore's major technology and residential destinations and is an important employment centre for residents of Sarjapur. Roads through Varthur and the Outer Ring Road provide connections toward Whitefield and <ExtLink href={`${WIKI}International_Tech_Park,_Bangalore`}>ITPL</ExtLink>.</p>
+  <p><strong>Whitefield</strong> is one of Bangalore's major technology and residential destinations and is an important employment centre for residents of Sarjapur. Roads through Varthur and the Outer Ring Road provide connections toward Whitefield and ITPL.</p>
 
   <p>The distance from different parts of Sarjapur to Whitefield is approximately <strong>15–20 km</strong>, depending on the route. This connectivity is relevant for professionals working in Whitefield as well as families seeking access to the area's schools, hospitals, retail centres, and entertainment destinations.</p>
 
   <h3 className="text-xl font-bold">Connectivity to Electronic City</h3>
 
-  <p><ExtLink href={`${WIKI}Electronic_City`}><strong>Electronic City</strong></ExtLink> forms another major employment corridor accessible from Sarjapur. The distance from the wider Sarjapur area is approximately <strong>18–22 km</strong>, although the actual travel distance and time depend on the project location, selected route, and traffic conditions.</p>
+  <p><strong>Electronic City</strong> forms another major employment corridor accessible from Sarjapur. The distance from the wider Sarjapur area is approximately <strong>18–22 km</strong>, although the actual travel distance and time depend on the project location, selected route, and traffic conditions.</p>
 
   <p>This connection is particularly relevant for professionals employed in the southern technology corridor, where numerous technology companies and business campuses are located.</p>
 
   <h3 className="text-xl font-bold">Airport Connectivity</h3>
 
-  <p><ExtLink href={`${WIKI}Kempegowda_International_Airport`}><strong>Kempegowda International Airport</strong></ExtLink> is located in North Bangalore and is approximately <strong>45–50 km</strong> from the broader Sarjapur corridor by road.</p>
+  <p><strong>Kempegowda International Airport</strong> is located in North Bangalore and is approximately <strong>45–50 km</strong> from the broader Sarjapur corridor by road.</p>
 
   <p>Airport travel therefore generally involves a longer cross-city journey compared with nearby employment and residential destinations. The actual travel time can vary considerably depending on traffic and the route selected. Major arterial roads and highway connections provide access toward the airport.</p>
 
@@ -413,7 +411,7 @@ export default function LocationSection() {
 <div className="space-y-6 text-gray-800">
   <h2 className="text-2xl font-bold">Why Sarjapur Works as a Location for Sobha Aurelia</h2>
 
-  <p>The proposed <IntLink href="/location"><strong>Sobha Aurelia location</strong></IntLink> places the project, with its planned <IntLink href="/floor-plan"><strong>2, 3 and 4 BHK apartments</strong></IntLink> starting at <IntLink href="/price"><strong>₹1.2 Cr*</strong></IntLink>, within one of Bangalore's active residential corridors. Sarjapur combines residential communities with access to workplaces, educational institutions, healthcare facilities, retail outlets, and everyday services.</p>
+  <p>The proposed <strong>Sobha Aurelia location</strong> places the project, with its planned <strong>2, 3 and 4 BHK apartments</strong> starting at <strong>₹1.2 Cr*</strong>, within one of Bangalore's active residential corridors. Sarjapur combines residential communities with access to workplaces, educational institutions, healthcare facilities, retail outlets, and everyday services.</p>
 
   <p>Existing road connectivity is currently the primary transportation advantage, while railway access and proposed metro infrastructure provide additional connectivity considerations. Wipro SEZ, RGA Tech Park, the ORR business belt, Whitefield, and Electronic City are all part of the wider network surrounding Sarjapur.</p>
 

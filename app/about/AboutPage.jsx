@@ -25,7 +25,7 @@ function AboutPage() {
           <DownloadActions/>
           <div className="mt-6 space-y-8">
             <p className="text-gray-800">
-              Buying a home that is still years from completion means relying on accurate, up-to-date information. Below, we answer the questions buyers ask us most about <IntLink href="/"><strong>Sobha Aurelia</strong></IntLink>, its developer, and this website.
+              Buying a home that is still years from completion means relying on accurate, up-to-date information. Below, we answer the <IntLink href="/faq">questions buyers ask us most</IntLink> about <IntLink href="/"><strong>Sobha Aurelia</strong></IntLink>, its developer, and this website.
             </p>
 
             <div className="overflow-x-auto">

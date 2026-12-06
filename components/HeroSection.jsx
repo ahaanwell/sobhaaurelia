@@ -37,7 +37,7 @@ export default function HeroSection() {
 
           <div className="flex items-center justify-center lg:justify-start gap-2 text-lg mb-6">
             <FaMapMarkerAlt className="text-xl" />
-            <span>Sarjapur, Bangalore</span>
+            <span>Mullur, Sarjapur Road, Bangalore</span>
           </div>
 
           {/* Buttons (Mobile Only) */}

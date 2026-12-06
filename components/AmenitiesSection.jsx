@@ -33,9 +33,9 @@ export default function AmenitiesSection() {
 
         <div className="w-full h-px bg-gray-200 mb-5" />
         <div className="space-y-6 text-gray-800 mb-6">
-  <p>The proposed <IntLink href="/amenities"><strong>amenities at Sobha Aurelia</strong></IntLink> are expected to contribute to its positioning as a premium residential community in <ExtLink href="https://en.wikipedia.org/wiki/Sarjapur"><strong>Sarjapur</strong></ExtLink>, Bangalore. However, the <strong>official and final amenity list has not yet been released</strong> in the available project information.</p>
+  <p>The proposed <IntLink href="/amenities"><strong>amenities at Sobha Aurelia</strong></IntLink> are expected to contribute to its positioning as a premium residential community in <strong>Sarjapur</strong>, Bangalore. However, the <strong>official and final amenity list has not yet been released</strong> in the available project information.</p>
 
-  <p>The clubhouse, recreational areas, landscaped spaces, fitness facilities and other community features will need to be confirmed through the developer's official brochure, approved <IntLink href="/master-plan">master plan</IntLink> and final amenity layout. Until these documents are available, the facilities described below should be treated as <strong>indicative possibilities rather than confirmed amenities</strong>.</p>
+  <p>The clubhouse, recreational areas, landscaped spaces, fitness facilities and other community features will need to be confirmed through the developer's official brochure, approved master plan and final amenity layout. Until these documents are available, the facilities described below should be treated as <strong>indicative possibilities rather than confirmed amenities</strong>.</p>
 </div>
         <ul
           className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-3 lg:gap-4"
@@ -65,7 +65,7 @@ export default function AmenitiesSection() {
         <div className="space-y-6 text-gray-800 mt-6">
   <h3 className="text-xl font-bold">Clubhouse</h3>
 
-  <p>A <ExtLink href="https://en.wikipedia.org/wiki/Clubhouse">clubhouse</ExtLink> can function as the central indoor community space within a large residential development. It may provide residents with areas for social gatherings, recreation, fitness and other community activities.</p>
+  <p>A clubhouse can function as the central indoor community space within a large residential development. It may provide residents with areas for social gatherings, recreation, fitness and other community activities.</p>
 
   <p>The final Sobha Aurelia clubhouse design could include indoor recreation spaces, fitness facilities and multipurpose community areas. However, its size, specifications and exact facilities should be verified against the official project documents once released.</p>
 
@@ -77,7 +77,7 @@ export default function AmenitiesSection() {
 
   <h3 className="text-xl font-bold">Swimming Pool</h3>
 
-  <p>A <ExtLink href="https://en.wikipedia.org/wiki/Swimming_pool">swimming pool</ExtLink> can provide residents with a dedicated space for recreation, relaxation and leisure activities.</p>
+  <p>A swimming pool can provide residents with a dedicated space for recreation, relaxation and leisure activities.</p>
 
   <p>If included in the final Sobha Aurelia amenity plan, the pool area may be integrated with the surrounding recreational and landscape zones. Details such as the pool size, children's pool, changing facilities and associated features should be confirmed once the official amenity specifications are published.</p>
 
@@ -89,7 +89,7 @@ export default function AmenitiesSection() {
 
   <h3 className="text-xl font-bold">Landscaped Open Spaces</h3>
 
-  <p>With the proposed development spread across <IntLink href="/master-plan"><strong>approximately 25 acres</strong></IntLink>, landscaping could form an important component of the overall community design.</p>
+  <p>With the proposed development spread across approximately 25 acres, landscaping could form an important component of the overall community design.</p>
 
   <p>Potential outdoor spaces may include lawns, gardens, shaded pedestrian paths and seating areas. These spaces can provide residents with opportunities to spend time outdoors and enjoy quieter areas within the community.</p>
 
@@ -121,7 +121,7 @@ export default function AmenitiesSection() {
 
   <h3 className="text-xl font-bold">Parking and Internal Transportation</h3>
 
-  <p>Parking facilities will be an important consideration for prospective buyers, particularly across the different <IntLink href="/floor-plan">2, 3 and 4 BHK configurations</IntLink>.</p>
+  <p>Parking facilities will be an important consideration for prospective buyers, particularly across the different 2, 3 and 4 BHK configurations.</p>
 
   <p>The final project plan should clarify the number and allocation of parking spaces, including provisions associated with individual apartments and visitor parking. Buyers should also review the location of parking areas in relation to the residential towers and common facilities.</p>
 
